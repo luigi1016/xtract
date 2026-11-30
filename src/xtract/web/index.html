@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xtract</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <span class="brand">xtract</span>
+  <span id="test-server" class="pill muted" title="Calls go to a local stand-in, not to Unsiloed" hidden>Test server</span>
+  <label id="practice" class="switch" title="Practice mode uses built-in sample results. No API key needed and no credits used.">
+    <input id="practice-toggle" type="checkbox"> Practice mode
+  </label>
+  <nav id="nav">
+    <button class="tab" data-view="run">Run</button>
+    <button class="tab" data-view="setup">Setup</button>
+  </nav>
+</header>
+
+<main>
+  <section id="key" class="narrow">
+    <h1>Connect to Unsiloed</h1>
+    <p class="sub">Paste your API key. It is only sent to Unsiloed.</p>
+    <input id="key-input" type="password" placeholder="Your Unsiloed API key" autocomplete="off">
+    <p id="key-error" class="error"></p>
+    <button id="key-save" class="primary wide">Continue</button>
+    <button id="key-cancel" class="link-button" hidden>Keep the current key</button>
+    <p class="sub stored">Saved on this computer as plain text, readable only by your user account, in<br><code id="key-file"></code></p>
+  </section>
+
+  <section id="home">
+    <label id="drop" class="drop">
+      <input id="file" type="file" accept="application/pdf" hidden>
+      <span id="drop-off" class="banner" hidden>Unavailable in practice mode</span>
+      <span id="drop-title" class="drop-title">Drop a PDF packet here</span>
+      <span class="sub">or <span class="link">choose a file</span></span>
+      <span id="drop-supports" class="sub drop-supports"></span>
+    </label>
+    <p id="home-note" class="note"></p>
+    <p class="sub gap">Or try a sample packet</p>
+    <div id="samples"></div>
+    <div class="footer">
+      <div>
+        <p class="sub"><span id="home-key"></span> <button id="home-change-key" class="link-button inline">Change</button></p>
+        <p id="home-credits" class="sub"></p>
+      </div>
+      <span class="spacer"></span>
+      <button id="split" class="primary">Split packet</button>
+    </div>
+  </section>
+
+  <section id="progress">
+    <h1 id="progress-file"></h1>
+    <div id="steps"></div>
+    <div class="track"><div id="track-fill"></div></div>
+    <div id="failed" hidden>
+      <p id="run-error" class="error"></p>
+      <button id="failed-restart">Start over</button>
+    </div>
+  </section>
+
+  <section id="review">
+    <h1>Check the split</h1>
+    <p id="review-sub" class="sub"></p>
+    <div class="review">
+      <div id="groups"></div>
+      <div class="preview">
+        <div class="row">
+          <span id="preview-label" class="sub"></span>
+          <span class="spacer"></span>
+          <button id="prev" class="small" aria-label="Previous page">&lsaquo;</button>
+          <button id="next" class="small" aria-label="Next page">&rsaquo;</button>
+        </div>
+        <img id="preview-img" alt="Page preview">
+      </div>
+    </div>
+    <div class="footer">
+      <div>
+        <p id="assigned" class="sub"></p>
+        <p id="review-credits" class="sub"></p>
+      </div>
+      <span class="spacer"></span>
+      <button id="restart">Start over</button>
+      <button id="extract" class="primary">Looks right, extract</button>
+    </div>
+  </section>
+
+  <section id="done">
+    <h1 id="done-title"></h1>
+    <div class="tiles">
+      <div class="tile green"><span>Green, no need to check</span><b id="n-green"></b></div>
+      <div class="tile yellow"><span>Yellow, glance at it</span><b id="n-yellow"></b></div>
+      <div class="tile red"><span>Red, check this</span><b id="n-red"></b></div>
+    </div>
+    <p id="done-note" class="sub saved"></p>
+    <p id="done-source" class="sub saved"></p>
+    <div class="footer">
+      <button id="open-excel" class="primary">Open Excel</button>
+      <button id="show-folder">Show in folder</button>
+      <button id="open-packet">Open the PDF</button>
+      <span class="spacer"></span>
+      <button id="again">Run another packet</button>
+    </div>
+  </section>
+
+  <section id="setup">
+    <div class="setup">
+      <aside>
+        <p class="sub">Form types</p>
+        <div id="form-list"></div>
+        <button id="add-form" class="link-button">+ Add form type</button>
+        <button id="change-key" class="link-button bottom">Change API key</button>
+      </aside>
+      <div id="editor"></div>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

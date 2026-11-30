@@ -1,0 +1,1276 @@
+[
+  {
+    "id": "federal_k1",
+    "name": "Federal K-1",
+    "description": "Schedule K-1 (Form 1065), Partner's Share of Income, Deductions, Credits, etc. A single page with Parts I, II and III.",
+    "pages": 1,
+    "fields": [
+      {
+        "key": "partnership_ein",
+        "name": "A Partnership's EIN",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partnership_name_address",
+        "name": "B Partnership's name and address",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "irs_center",
+        "name": "C IRS center where partnership filed return",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_tin",
+        "name": "E Partner's SSN or TIN",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_name_address",
+        "name": "F Partner's name and address",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_entity_type",
+        "name": "I1 Type of entity",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "profit_pct_begin",
+        "name": "J Profit % beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "profit_pct_end",
+        "name": "J Profit % ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "loss_pct_begin",
+        "name": "J Loss % beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "loss_pct_end",
+        "name": "J Loss % ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_pct_begin",
+        "name": "J Capital % beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_pct_end",
+        "name": "J Capital % ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_nonrecourse_begin",
+        "name": "K1 Nonrecourse beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_nonrecourse_end",
+        "name": "K1 Nonrecourse ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_qualified_begin",
+        "name": "K1 Qualified nonrecourse financing beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_qualified_end",
+        "name": "K1 Qualified nonrecourse financing ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_recourse_begin",
+        "name": "K1 Recourse beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_recourse_end",
+        "name": "K1 Recourse ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_begin",
+        "name": "L Beginning capital account",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_contributed",
+        "name": "L Capital contributed during the year",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_net_income",
+        "name": "L Current year net income (loss)",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_withdrawals",
+        "name": "L Withdrawals and distributions",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_end",
+        "name": "L Ending capital account",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_1",
+        "name": "1 Ordinary business income (loss)",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_2",
+        "name": "2 Net rental real estate income (loss)",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_5",
+        "name": "5 Interest income",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_6a",
+        "name": "6a Ordinary dividends",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_6b",
+        "name": "6b Qualified dividends",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_7",
+        "name": "7 Royalties",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_8",
+        "name": "8 Net short-term capital gain (loss)",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_9a",
+        "name": "9a Net long-term capital gain (loss)",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_10",
+        "name": "10 Net section 1231 gain (loss)",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_12",
+        "name": "12 Section 179 deduction",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_13_code",
+        "name": "13 Other deductions, code",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "box_13",
+        "name": "13 Other deductions, amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_17_code",
+        "name": "17 AMT items, code",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "box_17",
+        "name": "17 AMT items, amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_18_code",
+        "name": "18 Tax-exempt income and nondeductible expenses, code",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "box_18",
+        "name": "18 Tax-exempt income and nondeductible expenses, amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_19_code",
+        "name": "19 Distributions, code",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "box_19",
+        "name": "19 Distributions, amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_20a_code",
+        "name": "20 Other information, first code",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "box_20a",
+        "name": "20 Other information, first amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_20b_code",
+        "name": "20 Other information, second code",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "box_20b",
+        "name": "20 Other information, second amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "box_21",
+        "name": "21 Foreign taxes paid or accrued",
+        "type": "number",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "id": "federal_k3",
+    "name": "Federal K-3",
+    "description": "Schedule K-3 (Form 1065), Partner's Share of Income, Deductions, Credits, etc., International. 21 pages.",
+    "pages": 21,
+    "fields": [
+      {
+        "key": "partnership_ein",
+        "name": "A Partnership's EIN",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partnership_name_address",
+        "name": "B Partnership's name and address",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_tin",
+        "name": "C Partner's SSN or TIN",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_name_address",
+        "name": "D Partner's name and address",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_1_A_country",
+        "name": "Part II line 1A Sales, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_1_A_us_source",
+        "name": "Part II line 1A Sales, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_1_A_total",
+        "name": "Part II line 1A Sales, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_3_A_country",
+        "name": "Part II line 3A Gross rental real estate income, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_3_A_us_source",
+        "name": "Part II line 3A Gross rental real estate income, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_3_A_total",
+        "name": "Part II line 3A Gross rental real estate income, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_6_A_country",
+        "name": "Part II line 6A Interest income, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_6_A_us_source",
+        "name": "Part II line 6A Interest income, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_6_A_total",
+        "name": "Part II line 6A Interest income, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_6_B_country",
+        "name": "Part II line 6B Interest income, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_6_B_passive",
+        "name": "Part II line 6B Interest income, passive",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_6_B_total",
+        "name": "Part II line 6B Interest income, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_7_A_country",
+        "name": "Part II line 7A Ordinary dividends, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_7_A_us_source",
+        "name": "Part II line 7A Ordinary dividends, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_7_A_total",
+        "name": "Part II line 7A Ordinary dividends, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_7_B_country",
+        "name": "Part II line 7B Ordinary dividends, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_7_B_passive",
+        "name": "Part II line 7B Ordinary dividends, passive",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_7_B_total",
+        "name": "Part II line 7B Ordinary dividends, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_8_A_country",
+        "name": "Part II line 8A Qualified dividends, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_8_A_us_source",
+        "name": "Part II line 8A Qualified dividends, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_8_A_total",
+        "name": "Part II line 8A Qualified dividends, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_8_B_country",
+        "name": "Part II line 8B Qualified dividends, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_8_B_passive",
+        "name": "Part II line 8B Qualified dividends, passive",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_8_B_total",
+        "name": "Part II line 8B Qualified dividends, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_10_A_country",
+        "name": "Part II line 10A Royalties and license fees, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_10_A_us_source",
+        "name": "Part II line 10A Royalties and license fees, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_10_A_total",
+        "name": "Part II line 10A Royalties and license fees, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_12_A_country",
+        "name": "Part II line 12A Net long-term capital gain, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_12_A_by_partner",
+        "name": "Part II line 12A Net long-term capital gain, by partner",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_12_A_total",
+        "name": "Part II line 12A Net long-term capital gain, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_15_A_country",
+        "name": "Part II line 15A Net section 1231 gain, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_15_A_us_source",
+        "name": "Part II line 15A Net section 1231 gain, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_15_A_total",
+        "name": "Part II line 15A Net section 1231 gain, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_24_us_source",
+        "name": "Part II line 24 Total gross income, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_24_passive",
+        "name": "Part II line 24 Total gross income, passive",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_24_by_partner",
+        "name": "Part II line 24 Total gross income, by partner",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_24_total",
+        "name": "Part II line 24 Total gross income, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_25_us_source",
+        "name": "Part II line 25 Expenses allocable to sales income, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_25_total",
+        "name": "Part II line 25 Expenses allocable to sales income, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_27_by_partner",
+        "name": "Part II line 27 Net short-term capital loss, by partner",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_27_total",
+        "name": "Part II line 27 Net short-term capital loss, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_33_us_source",
+        "name": "Part II line 33 Allocable rental expenses, depreciation, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_33_total",
+        "name": "Part II line 33 Allocable rental expenses, depreciation, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_34_us_source",
+        "name": "Part II line 34 Allocable rental expenses, other, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_34_total",
+        "name": "Part II line 34 Allocable rental expenses, other, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_37_us_source",
+        "name": "Part II line 37 Depreciation not included on line 33 or 35, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_37_total",
+        "name": "Part II line 37 Depreciation not included on line 33 or 35, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_38_us_source",
+        "name": "Part II line 38 Charitable contributions, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_38_total",
+        "name": "Part II line 38 Charitable contributions, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_42_by_partner",
+        "name": "Part II line 42 Other interest expense, investment, by partner",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_42_total",
+        "name": "Part II line 42 Other interest expense, investment, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_54_us_source",
+        "name": "Part II line 54 Total deductions, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_54_by_partner",
+        "name": "Part II line 54 Total deductions, by partner",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_54_total",
+        "name": "Part II line 54 Total deductions, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_55_us_source",
+        "name": "Part II line 55 Net income (loss), us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_55_passive",
+        "name": "Part II line 55 Net income (loss), passive",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_55_by_partner",
+        "name": "Part II line 55 Net income (loss), by partner",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_55_total",
+        "name": "Part II line 55 Net income (loss), total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s2_line_1_us_source",
+        "name": "Part III Section 2 line 1 Total average value of assets, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s2_line_1_passive",
+        "name": "Part III Section 2 line 1 Total average value of assets, passive",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s2_line_1_total",
+        "name": "Part III Section 2 line 1 Total average value of assets, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s2_line_6a_us_source",
+        "name": "Part III Section 2 line 6a Total assets used for apportionment, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s2_line_6a_passive",
+        "name": "Part III Section 2 line 6a Total assets used for apportionment, passive",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s2_line_6a_total",
+        "name": "Part III Section 2 line 6a Total assets used for apportionment, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s2_line_6c_us_source",
+        "name": "Part III Section 2 line 6c Assets attracting investment interest expense, us source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s2_line_6c_passive",
+        "name": "Part III Section 2 line 6c Assets attracting investment interest expense, passive",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s2_line_6c_total",
+        "name": "Part III Section 2 line 6c Assets attracting investment interest expense, total",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s4_line_1A_country",
+        "name": "Part III Section 4 line 1A Foreign taxes, country",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "p3s4_line_1A_type_of_tax",
+        "name": "Part III Section 4 line 1A Foreign taxes, type of tax",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "p3s4_line_1A_passive_foreign",
+        "name": "Part III Section 4 line 1A Foreign taxes, passive foreign",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "p3s4_line_1A_total",
+        "name": "Part III Section 4 line 1A Foreign taxes, total",
+        "type": "number",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "id": "ca_k1",
+    "name": "California K-1",
+    "description": "California Schedule K-1 (565), Partner's Share of Income, Deductions, Credits, etc. Franchise Tax Board form, 4 pages.",
+    "pages": 4,
+    "fields": [
+      {
+        "key": "partner_name",
+        "name": "Partner's name",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_tin",
+        "name": "Partner's identifying number",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_address",
+        "name": "Partner's address",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_city",
+        "name": "Partner's city",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_state",
+        "name": "Partner's state",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_zip",
+        "name": "Partner's ZIP code",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partnership_ein",
+        "name": "Partnership's FEIN",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partnership_name",
+        "name": "Partnership's name",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partnership_address",
+        "name": "Partnership's address",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partnership_city",
+        "name": "Partnership's city",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partnership_state",
+        "name": "Partnership's state",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partnership_zip",
+        "name": "Partnership's ZIP code",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "liab_nonrecourse_begin",
+        "name": "E Nonrecourse beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_nonrecourse_end",
+        "name": "E Nonrecourse ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_qualified_begin",
+        "name": "E Qualified nonrecourse financing beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_qualified_end",
+        "name": "E Qualified nonrecourse financing ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_begin",
+        "name": "Capital account beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_contributed",
+        "name": "Capital contributed during year",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_net_income",
+        "name": "Current year net income (loss)",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_withdrawals",
+        "name": "Withdrawals and distributions",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_end",
+        "name": "Capital account ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "profit_pct_begin",
+        "name": "D Profit % beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "profit_pct_end",
+        "name": "D Profit % ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "loss_pct_begin",
+        "name": "D Loss % beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "loss_pct_end",
+        "name": "D Loss % ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_pct_begin",
+        "name": "D Capital % beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_pct_end",
+        "name": "D Capital % ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_1_federal",
+        "name": "1 Ordinary income (loss) from trade or business, (b) federal",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_1_adjustment",
+        "name": "1 Ordinary income (loss) from trade or business, (c) California adjustment",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_1_total",
+        "name": "1 Ordinary income (loss) from trade or business, (d) total using California law",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_1_ca_source",
+        "name": "1 Ordinary income (loss) from trade or business, (e) California source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_2_federal",
+        "name": "2 Net income (loss) from rental real estate, (b) federal",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_2_adjustment",
+        "name": "2 Net income (loss) from rental real estate, (c) California adjustment",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_2_total",
+        "name": "2 Net income (loss) from rental real estate, (d) total using California law",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_2_ca_source",
+        "name": "2 Net income (loss) from rental real estate, (e) California source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_5_federal",
+        "name": "5 Interest income, (b) federal",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_5_total",
+        "name": "5 Interest income, (d) total using California law",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_6_federal",
+        "name": "6 Dividends, (b) federal",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_6_total",
+        "name": "6 Dividends, (d) total using California law",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_7_federal",
+        "name": "7 Royalties, (b) federal",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_7_total",
+        "name": "7 Royalties, (d) total using California law",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_8_federal",
+        "name": "8 Net short-term capital gain (loss), (b) federal",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_8_total",
+        "name": "8 Net short-term capital gain (loss), (d) total using California law",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_9_federal",
+        "name": "9 Net long-term capital gain (loss), (b) federal",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_9_total",
+        "name": "9 Net long-term capital gain (loss), (d) total using California law",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_10a_federal",
+        "name": "10a Total gain under IRC Section 1231, (b) federal",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_10a_total",
+        "name": "10a Total gain under IRC Section 1231, (d) total using California law",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_10a_ca_source",
+        "name": "10a Total gain under IRC Section 1231, (e) California source",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_13c_federal",
+        "name": "13c Investment interest expense, (b) federal",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_13c_total",
+        "name": "13c Investment interest expense, (d) total using California law",
+        "type": "number",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "id": "ny_k1",
+    "name": "New York K-1",
+    "description": "New York Form IT-204-IP, New York Partner's Schedule K-1. 5 pages.",
+    "pages": 5,
+    "fields": [
+      {
+        "key": "partnership_name",
+        "name": "Partnership's name",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partnership_ein",
+        "name": "Partnership's EIN",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "business_allocation_pct",
+        "name": "C Business allocation percentage",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "partner_name",
+        "name": "Partner's name",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_tin",
+        "name": "Partner's identifying number",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_address",
+        "name": "Partner's address",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_city",
+        "name": "Partner's city",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_state",
+        "name": "Partner's state",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "partner_zip",
+        "name": "Partner's ZIP code",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "profit_pct_begin",
+        "name": "H1 Profit % beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "profit_pct_end",
+        "name": "H1 Profit % ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "loss_pct_begin",
+        "name": "H2 Loss % beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "loss_pct_end",
+        "name": "H2 Loss % ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_pct_begin",
+        "name": "H3 Capital % beginning",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_pct_end",
+        "name": "H3 Capital % ending",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_nonrecourse_end",
+        "name": "I1 Nonrecourse",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "liab_recourse_end",
+        "name": "I3 Recourse",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_begin",
+        "name": "J1 Beginning capital account",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_net_income",
+        "name": "J4 Current year increase (decrease)",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_withdrawals",
+        "name": "J5 Withdrawals and distributions, cash",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "capital_end",
+        "name": "J7 Ending capital account",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_13_identify",
+        "name": "13 Other deductions, identify",
+        "type": "text",
+        "description": ""
+      },
+      {
+        "key": "line_1_federal",
+        "name": "1 Ordinary business income (loss), federal K-1 amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_1_ny",
+        "name": "1 Ordinary business income (loss), New York State amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_5_federal",
+        "name": "5 Interest income, federal K-1 amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_6_federal",
+        "name": "6 Ordinary dividends, federal K-1 amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_7_federal",
+        "name": "7 Royalties, federal K-1 amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_8_federal",
+        "name": "8 Net short-term capital gain (loss), federal K-1 amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_9_federal",
+        "name": "9 Net long-term capital gain (loss), federal K-1 amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_10_federal",
+        "name": "10 Net section 1231 gain (loss), federal K-1 amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_10_ny",
+        "name": "10 Net section 1231 gain (loss), New York State amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_12_federal",
+        "name": "12 Section 179 deduction, federal K-1 amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_12_ny",
+        "name": "12 Section 179 deduction, New York State amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_13_federal",
+        "name": "13 Other deductions, federal K-1 amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_16_federal",
+        "name": "16 Tax-exempt income and nondeductible expenses, federal K-1 amount",
+        "type": "number",
+        "description": ""
+      },
+      {
+        "key": "line_17_federal",
+        "name": "17 Distributions, cash and marketable securities, federal K-1 amount",
+        "type": "number",
+        "description": ""
+      }
+    ]
+  }
+]

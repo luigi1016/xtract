@@ -1,0 +1,736 @@
+{
+  "seed": 1,
+  "partner": {
+    "name": "Jordan A. Whitfield",
+    "tin": "XXX-XX-4821",
+    "address": "18 Sample Lane",
+    "city": "Naples",
+    "state": "FL",
+    "zip": "34102"
+  },
+  "pages": 10,
+  "documents": [
+    {
+      "file": "forms/01_cedar_ridge_federal_k1.pdf",
+      "form_type": "federal_k1",
+      "partnership": "Cedar Ridge Energy Partners, LP",
+      "ein": "69-3317420",
+      "packet_pages": [
+        1,
+        1
+      ],
+      "fields": [
+        {
+          "key": "partnership_ein",
+          "label": "A Partnership's EIN",
+          "value": "69-3317420",
+          "printed": "69-3317420"
+        },
+        {
+          "key": "partnership_name_address",
+          "label": "B Partnership's name and address",
+          "value": "Cedar Ridge Energy Partners, LP\n2200 Demo Parkway\nHouston, TX 77002",
+          "printed": "Cedar Ridge Energy Partners, LP\n2200 Demo Parkway\nHouston, TX 77002"
+        },
+        {
+          "key": "partner_tin",
+          "label": "E Partner's SSN or TIN",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_name_address",
+          "label": "F Partner's name and address",
+          "value": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102",
+          "printed": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102"
+        },
+        {
+          "key": "irs_center",
+          "label": "C IRS center where partnership filed return",
+          "value": "E-FILE",
+          "printed": "E-FILE"
+        },
+        {
+          "key": "partner_entity_type",
+          "label": "I1 Type of entity",
+          "value": "Individual",
+          "printed": "Individual"
+        },
+        {
+          "key": "box_1",
+          "label": "1 Ordinary business income (loss)",
+          "value": 130655,
+          "printed": "130,655"
+        },
+        {
+          "key": "box_5",
+          "label": "5 Interest income",
+          "value": 6446,
+          "printed": "6,446"
+        },
+        {
+          "key": "box_6a",
+          "label": "6a Ordinary dividends",
+          "value": 2951,
+          "printed": "2,951"
+        },
+        {
+          "key": "box_7",
+          "label": "7 Royalties",
+          "value": 18289,
+          "printed": "18,289"
+        },
+        {
+          "key": "box_8",
+          "label": "8 Net short-term capital gain (loss)",
+          "value": -736,
+          "printed": "(736)"
+        },
+        {
+          "key": "box_9a",
+          "label": "9a Net long-term capital gain (loss)",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "box_13",
+          "label": "13 Other deductions, amount",
+          "value": 3887,
+          "printed": "3,887"
+        },
+        {
+          "key": "box_13_code",
+          "label": "13 Other deductions, code",
+          "value": "H",
+          "printed": "H"
+        },
+        {
+          "key": "box_6b",
+          "label": "6b Qualified dividends",
+          "value": 2584,
+          "printed": "2,584"
+        },
+        {
+          "key": "box_21",
+          "label": "21 Foreign taxes paid or accrued",
+          "value": 133,
+          "printed": "133"
+        },
+        {
+          "key": "box_19_code",
+          "label": "19 Distributions, code",
+          "value": "A",
+          "printed": "A"
+        },
+        {
+          "key": "box_19",
+          "label": "19 Distributions, amount",
+          "value": 37232,
+          "printed": "37,232"
+        },
+        {
+          "key": "box_20a_code",
+          "label": "20 Other information, first code",
+          "value": "A",
+          "printed": "A"
+        },
+        {
+          "key": "box_20a",
+          "label": "20 Other information, first amount",
+          "value": 27686,
+          "printed": "27,686"
+        },
+        {
+          "key": "box_20b_code",
+          "label": "20 Other information, second code",
+          "value": "B",
+          "printed": "B"
+        },
+        {
+          "key": "box_20b",
+          "label": "20 Other information, second amount",
+          "value": 1004,
+          "printed": "1,004"
+        },
+        {
+          "key": "capital_begin",
+          "label": "L Beginning capital account",
+          "value": 512493,
+          "printed": "512,493"
+        },
+        {
+          "key": "capital_net_income",
+          "label": "L Current year net income (loss)",
+          "value": 198634,
+          "printed": "198,634"
+        },
+        {
+          "key": "capital_withdrawals",
+          "label": "L Withdrawals and distributions",
+          "value": 37232,
+          "printed": "37,232"
+        },
+        {
+          "key": "capital_end",
+          "label": "L Ending capital account",
+          "value": 673895,
+          "printed": "673,895"
+        },
+        {
+          "key": "liab_nonrecourse_begin",
+          "label": "K1 Nonrecourse beginning",
+          "value": 109738,
+          "printed": "109,738"
+        },
+        {
+          "key": "liab_nonrecourse_end",
+          "label": "K1 Nonrecourse ending",
+          "value": 70241,
+          "printed": "70,241"
+        },
+        {
+          "key": "profit_pct_begin",
+          "label": "J Profit % beginning",
+          "value": 0.75,
+          "printed": "0.75"
+        },
+        {
+          "key": "profit_pct_end",
+          "label": "J Profit % ending",
+          "value": 0.75,
+          "printed": "0.75"
+        },
+        {
+          "key": "loss_pct_begin",
+          "label": "J Loss % beginning",
+          "value": 0.75,
+          "printed": "0.75"
+        },
+        {
+          "key": "loss_pct_end",
+          "label": "J Loss % ending",
+          "value": 0.75,
+          "printed": "0.75"
+        },
+        {
+          "key": "capital_pct_begin",
+          "label": "J Capital % beginning",
+          "value": 0.75,
+          "printed": "0.75"
+        },
+        {
+          "key": "capital_pct_end",
+          "label": "J Capital % ending",
+          "value": 0.75,
+          "printed": "0.75"
+        }
+      ]
+    },
+    {
+      "file": "forms/02_cedar_ridge_ca_k1.pdf",
+      "form_type": "ca_k1",
+      "partnership": "Cedar Ridge Energy Partners, LP",
+      "ein": "69-3317420",
+      "packet_pages": [
+        2,
+        5
+      ],
+      "fields": [
+        {
+          "key": "partnership_name",
+          "label": "Partnership's name",
+          "value": "Cedar Ridge Energy Partners, LP",
+          "printed": "Cedar Ridge Energy Partners, LP"
+        },
+        {
+          "key": "partnership_ein",
+          "label": "Partnership's FEIN",
+          "value": "69-3317420",
+          "printed": "69-3317420"
+        },
+        {
+          "key": "partner_name",
+          "label": "Partner's name",
+          "value": "Jordan A. Whitfield",
+          "printed": "Jordan A. Whitfield"
+        },
+        {
+          "key": "partner_tin",
+          "label": "Partner's identifying number",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_address",
+          "label": "Partner's address",
+          "value": "18 Sample Lane",
+          "printed": "18 Sample Lane"
+        },
+        {
+          "key": "partner_city",
+          "label": "Partner's city",
+          "value": "Naples",
+          "printed": "Naples"
+        },
+        {
+          "key": "partner_state",
+          "label": "Partner's state",
+          "value": "FL",
+          "printed": "FL"
+        },
+        {
+          "key": "partner_zip",
+          "label": "Partner's ZIP code",
+          "value": "34102",
+          "printed": "34102"
+        },
+        {
+          "key": "partnership_address",
+          "label": "Partnership's address",
+          "value": "2200 Demo Parkway",
+          "printed": "2200 Demo Parkway"
+        },
+        {
+          "key": "partnership_city",
+          "label": "Partnership's city",
+          "value": "Houston",
+          "printed": "Houston"
+        },
+        {
+          "key": "partnership_state",
+          "label": "Partnership's state",
+          "value": "TX",
+          "printed": "TX"
+        },
+        {
+          "key": "partnership_zip",
+          "label": "Partnership's ZIP code",
+          "value": "77002",
+          "printed": "77002"
+        },
+        {
+          "key": "line_1_federal",
+          "label": "1 Ordinary income (loss) from trade or business, (b) federal",
+          "value": 130655,
+          "printed": "130,655"
+        },
+        {
+          "key": "line_1_adjustment",
+          "label": "1 Ordinary income (loss) from trade or business, (c) California adjustment",
+          "value": -2824,
+          "printed": "(2,824)"
+        },
+        {
+          "key": "line_1_total",
+          "label": "1 Ordinary income (loss) from trade or business, (d) total using California law",
+          "value": 127831,
+          "printed": "127,831"
+        },
+        {
+          "key": "line_1_ca_source",
+          "label": "1 Ordinary income (loss) from trade or business, (e) California source",
+          "value": 28123,
+          "printed": "28,123"
+        },
+        {
+          "key": "line_5_federal",
+          "label": "5 Interest income, (b) federal",
+          "value": 6446,
+          "printed": "6,446"
+        },
+        {
+          "key": "line_5_total",
+          "label": "5 Interest income, (d) total using California law",
+          "value": 6446,
+          "printed": "6,446"
+        },
+        {
+          "key": "line_6_federal",
+          "label": "6 Dividends, (b) federal",
+          "value": 2951,
+          "printed": "2,951"
+        },
+        {
+          "key": "line_6_total",
+          "label": "6 Dividends, (d) total using California law",
+          "value": 2951,
+          "printed": "2,951"
+        },
+        {
+          "key": "line_7_federal",
+          "label": "7 Royalties, (b) federal",
+          "value": 18289,
+          "printed": "18,289"
+        },
+        {
+          "key": "line_7_total",
+          "label": "7 Royalties, (d) total using California law",
+          "value": 18289,
+          "printed": "18,289"
+        },
+        {
+          "key": "line_8_federal",
+          "label": "8 Net short-term capital gain (loss), (b) federal",
+          "value": -736,
+          "printed": "(736)"
+        },
+        {
+          "key": "line_8_total",
+          "label": "8 Net short-term capital gain (loss), (d) total using California law",
+          "value": -736,
+          "printed": "(736)"
+        },
+        {
+          "key": "line_9_federal",
+          "label": "9 Net long-term capital gain (loss), (b) federal",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "line_9_total",
+          "label": "9 Net long-term capital gain (loss), (d) total using California law",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "line_13c_federal",
+          "label": "13c Investment interest expense, (b) federal",
+          "value": 3887,
+          "printed": "3,887"
+        },
+        {
+          "key": "line_13c_total",
+          "label": "13c Investment interest expense, (d) total using California law",
+          "value": 3887,
+          "printed": "3,887"
+        },
+        {
+          "key": "capital_begin",
+          "label": "Capital account beginning",
+          "value": 512493,
+          "printed": "512,493"
+        },
+        {
+          "key": "capital_net_income",
+          "label": "Current year net income (loss)",
+          "value": 198634,
+          "printed": "198,634"
+        },
+        {
+          "key": "capital_withdrawals",
+          "label": "Withdrawals and distributions",
+          "value": 37232,
+          "printed": "37,232"
+        },
+        {
+          "key": "capital_end",
+          "label": "Capital account ending",
+          "value": 673895,
+          "printed": "673,895"
+        },
+        {
+          "key": "profit_pct_begin",
+          "label": "D Profit % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "profit_pct_end",
+          "label": "D Profit % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "loss_pct_begin",
+          "label": "D Loss % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "loss_pct_end",
+          "label": "D Loss % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "capital_pct_begin",
+          "label": "D Capital % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "capital_pct_end",
+          "label": "D Capital % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "liab_nonrecourse_begin",
+          "label": "E Nonrecourse beginning",
+          "value": 109738,
+          "printed": "109,738"
+        },
+        {
+          "key": "liab_nonrecourse_end",
+          "label": "E Nonrecourse ending",
+          "value": 70241,
+          "printed": "70,241"
+        }
+      ]
+    },
+    {
+      "file": "forms/03_cedar_ridge_ny_k1.pdf",
+      "form_type": "ny_k1",
+      "partnership": "Cedar Ridge Energy Partners, LP",
+      "ein": "69-3317420",
+      "packet_pages": [
+        6,
+        10
+      ],
+      "fields": [
+        {
+          "key": "partnership_name",
+          "label": "Partnership's name",
+          "value": "Cedar Ridge Energy Partners, LP",
+          "printed": "Cedar Ridge Energy Partners, LP"
+        },
+        {
+          "key": "partnership_ein",
+          "label": "Partnership's EIN",
+          "value": "69-3317420",
+          "printed": "69-3317420"
+        },
+        {
+          "key": "partner_name",
+          "label": "Partner's name",
+          "value": "Jordan A. Whitfield",
+          "printed": "Jordan A. Whitfield"
+        },
+        {
+          "key": "partner_tin",
+          "label": "Partner's identifying number",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_address",
+          "label": "Partner's address",
+          "value": "18 Sample Lane",
+          "printed": "18 Sample Lane"
+        },
+        {
+          "key": "partner_city",
+          "label": "Partner's city",
+          "value": "Naples",
+          "printed": "Naples"
+        },
+        {
+          "key": "partner_state",
+          "label": "Partner's state",
+          "value": "FL",
+          "printed": "FL"
+        },
+        {
+          "key": "partner_zip",
+          "label": "Partner's ZIP code",
+          "value": "34102",
+          "printed": "34102"
+        },
+        {
+          "key": "business_allocation_pct",
+          "label": "C Business allocation percentage",
+          "value": 15.0,
+          "printed": "15.0000"
+        },
+        {
+          "key": "line_1_federal",
+          "label": "1 Ordinary business income (loss), federal K-1 amount",
+          "value": 130655,
+          "printed": "130,655"
+        },
+        {
+          "key": "line_1_ny",
+          "label": "1 Ordinary business income (loss), New York State amount",
+          "value": 19598,
+          "printed": "19,598"
+        },
+        {
+          "key": "line_5_federal",
+          "label": "5 Interest income, federal K-1 amount",
+          "value": 6446,
+          "printed": "6,446"
+        },
+        {
+          "key": "line_6_federal",
+          "label": "6 Ordinary dividends, federal K-1 amount",
+          "value": 2951,
+          "printed": "2,951"
+        },
+        {
+          "key": "line_7_federal",
+          "label": "7 Royalties, federal K-1 amount",
+          "value": 18289,
+          "printed": "18,289"
+        },
+        {
+          "key": "line_8_federal",
+          "label": "8 Net short-term capital gain (loss), federal K-1 amount",
+          "value": -736,
+          "printed": "(736)"
+        },
+        {
+          "key": "line_9_federal",
+          "label": "9 Net long-term capital gain (loss), federal K-1 amount",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "line_13_federal",
+          "label": "13 Other deductions, federal K-1 amount",
+          "value": 3887,
+          "printed": "3,887"
+        },
+        {
+          "key": "line_17_federal",
+          "label": "17 Distributions, cash and marketable securities, federal K-1 amount",
+          "value": 37232,
+          "printed": "37,232"
+        },
+        {
+          "key": "line_13_identify",
+          "label": "13 Other deductions, identify",
+          "value": "Investment interest expense",
+          "printed": "Investment interest expense"
+        },
+        {
+          "key": "capital_begin",
+          "label": "J1 Beginning capital account",
+          "value": 512493,
+          "printed": "512,493"
+        },
+        {
+          "key": "capital_net_income",
+          "label": "J4 Current year increase (decrease)",
+          "value": 198634,
+          "printed": "198,634"
+        },
+        {
+          "key": "capital_withdrawals",
+          "label": "J5 Withdrawals and distributions, cash",
+          "value": 37232,
+          "printed": "37,232"
+        },
+        {
+          "key": "capital_end",
+          "label": "J7 Ending capital account",
+          "value": 673895,
+          "printed": "673,895"
+        },
+        {
+          "key": "profit_pct_begin",
+          "label": "H1 Profit % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "profit_pct_end",
+          "label": "H1 Profit % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "loss_pct_begin",
+          "label": "H2 Loss % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "loss_pct_end",
+          "label": "H2 Loss % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "capital_pct_begin",
+          "label": "H3 Capital % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "capital_pct_end",
+          "label": "H3 Capital % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "liab_nonrecourse_end",
+          "label": "I1 Nonrecourse",
+          "value": 70241,
+          "printed": "70,241"
+        }
+      ]
+    }
+  ],
+  "rollup": {
+    "federal_k1": {
+      "box_1": 130655,
+      "box_5": 6446,
+      "box_6a": 2951,
+      "box_7": 18289,
+      "box_8": -736,
+      "box_9a": 45049,
+      "box_13": 3887,
+      "box_6b": 2584,
+      "box_21": 133,
+      "box_19": 37232,
+      "box_20a": 27686,
+      "box_20b": 1004,
+      "capital_begin": 512493,
+      "capital_net_income": 198634,
+      "capital_withdrawals": 37232,
+      "capital_end": 673895,
+      "liab_nonrecourse_begin": 109738,
+      "liab_nonrecourse_end": 70241
+    },
+    "ca_k1": {
+      "line_1_federal": 130655,
+      "line_1_adjustment": -2824,
+      "line_1_total": 127831,
+      "line_1_ca_source": 28123,
+      "line_5_federal": 6446,
+      "line_5_total": 6446,
+      "line_6_federal": 2951,
+      "line_6_total": 2951,
+      "line_7_federal": 18289,
+      "line_7_total": 18289,
+      "line_8_federal": -736,
+      "line_8_total": -736,
+      "line_9_federal": 45049,
+      "line_9_total": 45049,
+      "line_13c_federal": 3887,
+      "line_13c_total": 3887,
+      "capital_begin": 512493,
+      "capital_net_income": 198634,
+      "capital_withdrawals": 37232,
+      "capital_end": 673895,
+      "liab_nonrecourse_begin": 109738,
+      "liab_nonrecourse_end": 70241
+    },
+    "ny_k1": {
+      "line_1_federal": 130655,
+      "line_1_ny": 19598,
+      "line_5_federal": 6446,
+      "line_6_federal": 2951,
+      "line_7_federal": 18289,
+      "line_8_federal": -736,
+      "line_9_federal": 45049,
+      "line_13_federal": 3887,
+      "line_17_federal": 37232,
+      "capital_begin": 512493,
+      "capital_net_income": 198634,
+      "capital_withdrawals": 37232,
+      "capital_end": 673895,
+      "liab_nonrecourse_end": 70241
+    }
+  }
+}

@@ -1,0 +1,31 @@
+[project]
+name = "xtract"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "httpx>=0.29.0",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "pypdf>=7.2.0",
+    "pypdfium2>=5.15.2",
+    "pywebview>=6.2.1",
+    "uvicorn>=0.55.0",
+    "xlsxwriter>=3.3.5",
+]
+
+[project.scripts]
+xtract = "xtract.app:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/xtract"]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+    "python-multipart>=0.0.34",
+]

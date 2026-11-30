@@ -1,0 +1,15 @@
+# never commit keys or personal settings, even if a copy ends up in this folder
+settings.json
+.env
+.env.*
+
+# local and generated
+.venv/
+__pycache__/
+.DS_Store
+.claude/
+*.xlsx
+
+# built apps
+dist/
+build/

@@ -1,0 +1,2514 @@
+{
+  "seed": 1,
+  "partner": {
+    "name": "Jordan A. Whitfield",
+    "tin": "XXX-XX-4821",
+    "address": "18 Sample Lane",
+    "city": "Naples",
+    "state": "FL",
+    "zip": "34102"
+  },
+  "pages": 84,
+  "documents": [
+    {
+      "file": "forms/01_harborline_federal_k1.pdf",
+      "form_type": "federal_k1",
+      "partnership": "Harborline Real Estate Fund III, LP",
+      "ein": "89-4410372",
+      "packet_pages": [
+        1,
+        1
+      ],
+      "fields": [
+        {
+          "key": "partnership_ein",
+          "label": "A Partnership's EIN",
+          "value": "89-4410372",
+          "printed": "89-4410372"
+        },
+        {
+          "key": "partnership_name_address",
+          "label": "B Partnership's name and address",
+          "value": "Harborline Real Estate Fund III, LP\n400 Example Plaza, Suite 1200\nSan Francisco, CA 94105",
+          "printed": "Harborline Real Estate Fund III, LP\n400 Example Plaza, Suite 1200\nSan Francisco, CA 94105"
+        },
+        {
+          "key": "partner_tin",
+          "label": "E Partner's SSN or TIN",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_name_address",
+          "label": "F Partner's name and address",
+          "value": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102",
+          "printed": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102"
+        },
+        {
+          "key": "irs_center",
+          "label": "C IRS center where partnership filed return",
+          "value": "E-FILE",
+          "printed": "E-FILE"
+        },
+        {
+          "key": "partner_entity_type",
+          "label": "I1 Type of entity",
+          "value": "Individual",
+          "printed": "Individual"
+        },
+        {
+          "key": "box_2",
+          "label": "2 Net rental real estate income (loss)",
+          "value": -24778,
+          "printed": "(24,778)"
+        },
+        {
+          "key": "box_5",
+          "label": "5 Interest income",
+          "value": 2631,
+          "printed": "2,631"
+        },
+        {
+          "key": "box_9a",
+          "label": "9a Net long-term capital gain (loss)",
+          "value": 5135,
+          "printed": "5,135"
+        },
+        {
+          "key": "box_10",
+          "label": "10 Net section 1231 gain (loss)",
+          "value": 38432,
+          "printed": "38,432"
+        },
+        {
+          "key": "box_13",
+          "label": "13 Other deductions, amount",
+          "value": 1465,
+          "printed": "1,465"
+        },
+        {
+          "key": "box_13_code",
+          "label": "13 Other deductions, code",
+          "value": "H",
+          "printed": "H"
+        },
+        {
+          "key": "box_19_code",
+          "label": "19 Distributions, code",
+          "value": "A",
+          "printed": "A"
+        },
+        {
+          "key": "box_19",
+          "label": "19 Distributions, amount",
+          "value": 33468,
+          "printed": "33,468"
+        },
+        {
+          "key": "box_20a_code",
+          "label": "20 Other information, first code",
+          "value": "A",
+          "printed": "A"
+        },
+        {
+          "key": "box_20a",
+          "label": "20 Other information, first amount",
+          "value": 2631,
+          "printed": "2,631"
+        },
+        {
+          "key": "box_20b_code",
+          "label": "20 Other information, second code",
+          "value": "B",
+          "printed": "B"
+        },
+        {
+          "key": "box_20b",
+          "label": "20 Other information, second amount",
+          "value": 244,
+          "printed": "244"
+        },
+        {
+          "key": "capital_begin",
+          "label": "L Beginning capital account",
+          "value": 621325,
+          "printed": "621,325"
+        },
+        {
+          "key": "capital_contributed",
+          "label": "L Capital contributed during the year",
+          "value": 71898,
+          "printed": "71,898"
+        },
+        {
+          "key": "capital_net_income",
+          "label": "L Current year net income (loss)",
+          "value": 19955,
+          "printed": "19,955"
+        },
+        {
+          "key": "capital_withdrawals",
+          "label": "L Withdrawals and distributions",
+          "value": 33468,
+          "printed": "33,468"
+        },
+        {
+          "key": "capital_end",
+          "label": "L Ending capital account",
+          "value": 679710,
+          "printed": "679,710"
+        },
+        {
+          "key": "liab_nonrecourse_begin",
+          "label": "K1 Nonrecourse beginning",
+          "value": 160076,
+          "printed": "160,076"
+        },
+        {
+          "key": "liab_nonrecourse_end",
+          "label": "K1 Nonrecourse ending",
+          "value": 99209,
+          "printed": "99,209"
+        },
+        {
+          "key": "liab_qualified_begin",
+          "label": "K1 Qualified nonrecourse financing beginning",
+          "value": 711554,
+          "printed": "711,554"
+        },
+        {
+          "key": "liab_qualified_end",
+          "label": "K1 Qualified nonrecourse financing ending",
+          "value": 229724,
+          "printed": "229,724"
+        },
+        {
+          "key": "profit_pct_begin",
+          "label": "J Profit % beginning",
+          "value": 1.25,
+          "printed": "1.25"
+        },
+        {
+          "key": "profit_pct_end",
+          "label": "J Profit % ending",
+          "value": 1.25,
+          "printed": "1.25"
+        },
+        {
+          "key": "loss_pct_begin",
+          "label": "J Loss % beginning",
+          "value": 1.25,
+          "printed": "1.25"
+        },
+        {
+          "key": "loss_pct_end",
+          "label": "J Loss % ending",
+          "value": 1.25,
+          "printed": "1.25"
+        },
+        {
+          "key": "capital_pct_begin",
+          "label": "J Capital % beginning",
+          "value": 1.25,
+          "printed": "1.25"
+        },
+        {
+          "key": "capital_pct_end",
+          "label": "J Capital % ending",
+          "value": 1.25,
+          "printed": "1.25"
+        }
+      ]
+    },
+    {
+      "file": "forms/02_harborline_federal_k3.pdf",
+      "form_type": "federal_k3",
+      "partnership": "Harborline Real Estate Fund III, LP",
+      "ein": "89-4410372",
+      "packet_pages": [
+        2,
+        22
+      ],
+      "fields": [
+        {
+          "key": "partnership_ein",
+          "label": "A Partnership's EIN",
+          "value": "89-4410372",
+          "printed": "89-4410372"
+        },
+        {
+          "key": "partnership_name_address",
+          "label": "B Partnership's name and address",
+          "value": "Harborline Real Estate Fund III, LP\n400 Example Plaza, Suite 1200\nSan Francisco, CA 94105",
+          "printed": "Harborline Real Estate Fund III, LP\n400 Example Plaza, Suite 1200\nSan Francisco, CA 94105"
+        },
+        {
+          "key": "partner_tin",
+          "label": "C Partner's SSN or TIN",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_name_address",
+          "label": "D Partner's name and address",
+          "value": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102",
+          "printed": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102"
+        },
+        {
+          "key": "line_3_A_country",
+          "label": "Part II line 3A Gross rental real estate income, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_3_A_us_source",
+          "label": "Part II line 3A Gross rental real estate income, us source",
+          "value": 140738,
+          "printed": "140,738"
+        },
+        {
+          "key": "line_3_A_total",
+          "label": "Part II line 3A Gross rental real estate income, total",
+          "value": 140738,
+          "printed": "140,738"
+        },
+        {
+          "key": "line_33_us_source",
+          "label": "Part II line 33 Allocable rental expenses, depreciation, us source",
+          "value": 66206,
+          "printed": "66,206"
+        },
+        {
+          "key": "line_33_total",
+          "label": "Part II line 33 Allocable rental expenses, depreciation, total",
+          "value": 66206,
+          "printed": "66,206"
+        },
+        {
+          "key": "line_34_us_source",
+          "label": "Part II line 34 Allocable rental expenses, other, us source",
+          "value": 99310,
+          "printed": "99,310"
+        },
+        {
+          "key": "line_34_total",
+          "label": "Part II line 34 Allocable rental expenses, other, total",
+          "value": 99310,
+          "printed": "99,310"
+        },
+        {
+          "key": "line_6_A_country",
+          "label": "Part II line 6A Interest income, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_6_A_us_source",
+          "label": "Part II line 6A Interest income, us source",
+          "value": 2631,
+          "printed": "2,631"
+        },
+        {
+          "key": "line_6_A_total",
+          "label": "Part II line 6A Interest income, total",
+          "value": 2631,
+          "printed": "2,631"
+        },
+        {
+          "key": "line_12_A_country",
+          "label": "Part II line 12A Net long-term capital gain, country",
+          "value": "XX",
+          "printed": "XX"
+        },
+        {
+          "key": "line_12_A_by_partner",
+          "label": "Part II line 12A Net long-term capital gain, by partner",
+          "value": 5135,
+          "printed": "5,135"
+        },
+        {
+          "key": "line_12_A_total",
+          "label": "Part II line 12A Net long-term capital gain, total",
+          "value": 5135,
+          "printed": "5,135"
+        },
+        {
+          "key": "line_15_A_country",
+          "label": "Part II line 15A Net section 1231 gain, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_15_A_us_source",
+          "label": "Part II line 15A Net section 1231 gain, us source",
+          "value": 38432,
+          "printed": "38,432"
+        },
+        {
+          "key": "line_15_A_total",
+          "label": "Part II line 15A Net section 1231 gain, total",
+          "value": 38432,
+          "printed": "38,432"
+        },
+        {
+          "key": "line_42_by_partner",
+          "label": "Part II line 42 Other interest expense, investment, by partner",
+          "value": 1465,
+          "printed": "1,465"
+        },
+        {
+          "key": "line_42_total",
+          "label": "Part II line 42 Other interest expense, investment, total",
+          "value": 1465,
+          "printed": "1,465"
+        },
+        {
+          "key": "line_24_by_partner",
+          "label": "Part II line 24 Total gross income, by partner",
+          "value": 5135,
+          "printed": "5,135"
+        },
+        {
+          "key": "line_54_by_partner",
+          "label": "Part II line 54 Total deductions, by partner",
+          "value": 1465,
+          "printed": "1,465"
+        },
+        {
+          "key": "line_55_by_partner",
+          "label": "Part II line 55 Net income (loss), by partner",
+          "value": 3670,
+          "printed": "3,670"
+        },
+        {
+          "key": "line_24_total",
+          "label": "Part II line 24 Total gross income, total",
+          "value": 186936,
+          "printed": "186,936"
+        },
+        {
+          "key": "line_54_total",
+          "label": "Part II line 54 Total deductions, total",
+          "value": 166981,
+          "printed": "166,981"
+        },
+        {
+          "key": "line_55_total",
+          "label": "Part II line 55 Net income (loss), total",
+          "value": 19955,
+          "printed": "19,955"
+        },
+        {
+          "key": "line_24_us_source",
+          "label": "Part II line 24 Total gross income, us source",
+          "value": 181801,
+          "printed": "181,801"
+        },
+        {
+          "key": "line_54_us_source",
+          "label": "Part II line 54 Total deductions, us source",
+          "value": 165516,
+          "printed": "165,516"
+        },
+        {
+          "key": "line_55_us_source",
+          "label": "Part II line 55 Net income (loss), us source",
+          "value": 16285,
+          "printed": "16,285"
+        },
+        {
+          "key": "p3s2_line_1_us_source",
+          "label": "Part III Section 2 line 1 Total average value of assets, us source",
+          "value": 650518,
+          "printed": "650,518"
+        },
+        {
+          "key": "p3s2_line_1_total",
+          "label": "Part III Section 2 line 1 Total average value of assets, total",
+          "value": 650518,
+          "printed": "650,518"
+        },
+        {
+          "key": "p3s2_line_6a_us_source",
+          "label": "Part III Section 2 line 6a Total assets used for apportionment, us source",
+          "value": 650518,
+          "printed": "650,518"
+        },
+        {
+          "key": "p3s2_line_6a_total",
+          "label": "Part III Section 2 line 6a Total assets used for apportionment, total",
+          "value": 650518,
+          "printed": "650,518"
+        },
+        {
+          "key": "p3s2_line_6c_us_source",
+          "label": "Part III Section 2 line 6c Assets attracting investment interest expense, us source",
+          "value": 650518,
+          "printed": "650,518"
+        },
+        {
+          "key": "p3s2_line_6c_total",
+          "label": "Part III Section 2 line 6c Assets attracting investment interest expense, total",
+          "value": 650518,
+          "printed": "650,518"
+        }
+      ]
+    },
+    {
+      "file": "forms/03_harborline_ca_k1.pdf",
+      "form_type": "ca_k1",
+      "partnership": "Harborline Real Estate Fund III, LP",
+      "ein": "89-4410372",
+      "packet_pages": [
+        23,
+        26
+      ],
+      "fields": [
+        {
+          "key": "partnership_name",
+          "label": "Partnership's name",
+          "value": "Harborline Real Estate Fund III, LP",
+          "printed": "Harborline Real Estate Fund III, LP"
+        },
+        {
+          "key": "partnership_ein",
+          "label": "Partnership's FEIN",
+          "value": "89-4410372",
+          "printed": "89-4410372"
+        },
+        {
+          "key": "partner_name",
+          "label": "Partner's name",
+          "value": "Jordan A. Whitfield",
+          "printed": "Jordan A. Whitfield"
+        },
+        {
+          "key": "partner_tin",
+          "label": "Partner's identifying number",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_address",
+          "label": "Partner's address",
+          "value": "18 Sample Lane",
+          "printed": "18 Sample Lane"
+        },
+        {
+          "key": "partner_city",
+          "label": "Partner's city",
+          "value": "Naples",
+          "printed": "Naples"
+        },
+        {
+          "key": "partner_state",
+          "label": "Partner's state",
+          "value": "FL",
+          "printed": "FL"
+        },
+        {
+          "key": "partner_zip",
+          "label": "Partner's ZIP code",
+          "value": "34102",
+          "printed": "34102"
+        },
+        {
+          "key": "partnership_address",
+          "label": "Partnership's address",
+          "value": "400 Example Plaza, Suite 1200",
+          "printed": "400 Example Plaza, Suite 1200"
+        },
+        {
+          "key": "partnership_city",
+          "label": "Partnership's city",
+          "value": "San Francisco",
+          "printed": "San Francisco"
+        },
+        {
+          "key": "partnership_state",
+          "label": "Partnership's state",
+          "value": "CA",
+          "printed": "CA"
+        },
+        {
+          "key": "partnership_zip",
+          "label": "Partnership's ZIP code",
+          "value": "94105",
+          "printed": "94105"
+        },
+        {
+          "key": "line_2_federal",
+          "label": "2 Net income (loss) from rental real estate, (b) federal",
+          "value": -24778,
+          "printed": "(24,778)"
+        },
+        {
+          "key": "line_2_adjustment",
+          "label": "2 Net income (loss) from rental real estate, (c) California adjustment",
+          "value": 193,
+          "printed": "193"
+        },
+        {
+          "key": "line_2_total",
+          "label": "2 Net income (loss) from rental real estate, (d) total using California law",
+          "value": -24585,
+          "printed": "(24,585)"
+        },
+        {
+          "key": "line_2_ca_source",
+          "label": "2 Net income (loss) from rental real estate, (e) California source",
+          "value": -24585,
+          "printed": "(24,585)"
+        },
+        {
+          "key": "line_5_federal",
+          "label": "5 Interest income, (b) federal",
+          "value": 2631,
+          "printed": "2,631"
+        },
+        {
+          "key": "line_5_total",
+          "label": "5 Interest income, (d) total using California law",
+          "value": 2631,
+          "printed": "2,631"
+        },
+        {
+          "key": "line_9_federal",
+          "label": "9 Net long-term capital gain (loss), (b) federal",
+          "value": 5135,
+          "printed": "5,135"
+        },
+        {
+          "key": "line_9_total",
+          "label": "9 Net long-term capital gain (loss), (d) total using California law",
+          "value": 5135,
+          "printed": "5,135"
+        },
+        {
+          "key": "line_10a_federal",
+          "label": "10a Total gain under IRC Section 1231, (b) federal",
+          "value": 38432,
+          "printed": "38,432"
+        },
+        {
+          "key": "line_10a_total",
+          "label": "10a Total gain under IRC Section 1231, (d) total using California law",
+          "value": 38432,
+          "printed": "38,432"
+        },
+        {
+          "key": "line_10a_ca_source",
+          "label": "10a Total gain under IRC Section 1231, (e) California source",
+          "value": 38432,
+          "printed": "38,432"
+        },
+        {
+          "key": "line_13c_federal",
+          "label": "13c Investment interest expense, (b) federal",
+          "value": 1465,
+          "printed": "1,465"
+        },
+        {
+          "key": "line_13c_total",
+          "label": "13c Investment interest expense, (d) total using California law",
+          "value": 1465,
+          "printed": "1,465"
+        },
+        {
+          "key": "capital_begin",
+          "label": "Capital account beginning",
+          "value": 621325,
+          "printed": "621,325"
+        },
+        {
+          "key": "capital_contributed",
+          "label": "Capital contributed during year",
+          "value": 71898,
+          "printed": "71,898"
+        },
+        {
+          "key": "capital_net_income",
+          "label": "Current year net income (loss)",
+          "value": 19955,
+          "printed": "19,955"
+        },
+        {
+          "key": "capital_withdrawals",
+          "label": "Withdrawals and distributions",
+          "value": 33468,
+          "printed": "33,468"
+        },
+        {
+          "key": "capital_end",
+          "label": "Capital account ending",
+          "value": 679710,
+          "printed": "679,710"
+        },
+        {
+          "key": "profit_pct_begin",
+          "label": "D Profit % beginning",
+          "value": 1.25,
+          "printed": "1.2500"
+        },
+        {
+          "key": "profit_pct_end",
+          "label": "D Profit % ending",
+          "value": 1.25,
+          "printed": "1.2500"
+        },
+        {
+          "key": "loss_pct_begin",
+          "label": "D Loss % beginning",
+          "value": 1.25,
+          "printed": "1.2500"
+        },
+        {
+          "key": "loss_pct_end",
+          "label": "D Loss % ending",
+          "value": 1.25,
+          "printed": "1.2500"
+        },
+        {
+          "key": "capital_pct_begin",
+          "label": "D Capital % beginning",
+          "value": 1.25,
+          "printed": "1.2500"
+        },
+        {
+          "key": "capital_pct_end",
+          "label": "D Capital % ending",
+          "value": 1.25,
+          "printed": "1.2500"
+        },
+        {
+          "key": "liab_nonrecourse_begin",
+          "label": "E Nonrecourse beginning",
+          "value": 160076,
+          "printed": "160,076"
+        },
+        {
+          "key": "liab_nonrecourse_end",
+          "label": "E Nonrecourse ending",
+          "value": 99209,
+          "printed": "99,209"
+        },
+        {
+          "key": "liab_qualified_begin",
+          "label": "E Qualified nonrecourse financing beginning",
+          "value": 711554,
+          "printed": "711,554"
+        },
+        {
+          "key": "liab_qualified_end",
+          "label": "E Qualified nonrecourse financing ending",
+          "value": 229724,
+          "printed": "229,724"
+        }
+      ]
+    },
+    {
+      "file": "forms/04_hudson_row_federal_k1.pdf",
+      "form_type": "federal_k1",
+      "partnership": "Hudson Row Hospitality Partners, LP",
+      "ein": "79-2085516",
+      "packet_pages": [
+        27,
+        27
+      ],
+      "fields": [
+        {
+          "key": "partnership_ein",
+          "label": "A Partnership's EIN",
+          "value": "79-2085516",
+          "printed": "79-2085516"
+        },
+        {
+          "key": "partnership_name_address",
+          "label": "B Partnership's name and address",
+          "value": "Hudson Row Hospitality Partners, LP\n75 Placeholder Street, 9th Floor\nNew York, NY 10013",
+          "printed": "Hudson Row Hospitality Partners, LP\n75 Placeholder Street, 9th Floor\nNew York, NY 10013"
+        },
+        {
+          "key": "partner_tin",
+          "label": "E Partner's SSN or TIN",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_name_address",
+          "label": "F Partner's name and address",
+          "value": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102",
+          "printed": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102"
+        },
+        {
+          "key": "irs_center",
+          "label": "C IRS center where partnership filed return",
+          "value": "E-FILE",
+          "printed": "E-FILE"
+        },
+        {
+          "key": "partner_entity_type",
+          "label": "I1 Type of entity",
+          "value": "Individual",
+          "printed": "Individual"
+        },
+        {
+          "key": "box_1",
+          "label": "1 Ordinary business income (loss)",
+          "value": 73447,
+          "printed": "73,447"
+        },
+        {
+          "key": "box_5",
+          "label": "5 Interest income",
+          "value": 108,
+          "printed": "108"
+        },
+        {
+          "key": "box_10",
+          "label": "10 Net section 1231 gain (loss)",
+          "value": 14188,
+          "printed": "14,188"
+        },
+        {
+          "key": "box_12",
+          "label": "12 Section 179 deduction",
+          "value": 10727,
+          "printed": "10,727"
+        },
+        {
+          "key": "box_13",
+          "label": "13 Other deductions, amount",
+          "value": 1137,
+          "printed": "1,137"
+        },
+        {
+          "key": "box_17",
+          "label": "17 AMT items, amount",
+          "value": 842,
+          "printed": "842"
+        },
+        {
+          "key": "box_18",
+          "label": "18 Tax-exempt income and nondeductible expenses, amount",
+          "value": 1137,
+          "printed": "1,137"
+        },
+        {
+          "key": "box_13_code",
+          "label": "13 Other deductions, code",
+          "value": "A",
+          "printed": "A"
+        },
+        {
+          "key": "box_17_code",
+          "label": "17 AMT items, code",
+          "value": "A",
+          "printed": "A"
+        },
+        {
+          "key": "box_18_code",
+          "label": "18 Tax-exempt income and nondeductible expenses, code",
+          "value": "C",
+          "printed": "C"
+        },
+        {
+          "key": "box_19_code",
+          "label": "19 Distributions, code",
+          "value": "A",
+          "printed": "A"
+        },
+        {
+          "key": "box_19",
+          "label": "19 Distributions, amount",
+          "value": 21803,
+          "printed": "21,803"
+        },
+        {
+          "key": "box_20a_code",
+          "label": "20 Other information, first code",
+          "value": "A",
+          "printed": "A"
+        },
+        {
+          "key": "box_20a",
+          "label": "20 Other information, first amount",
+          "value": 108,
+          "printed": "108"
+        },
+        {
+          "key": "box_20b_code",
+          "label": "20 Other information, second code",
+          "value": "B",
+          "printed": "B"
+        },
+        {
+          "key": "box_20b",
+          "label": "20 Other information, second amount",
+          "value": 51,
+          "printed": "51"
+        },
+        {
+          "key": "capital_begin",
+          "label": "L Beginning capital account",
+          "value": 173406,
+          "printed": "173,406"
+        },
+        {
+          "key": "capital_net_income",
+          "label": "L Current year net income (loss)",
+          "value": 74742,
+          "printed": "74,742"
+        },
+        {
+          "key": "capital_withdrawals",
+          "label": "L Withdrawals and distributions",
+          "value": 21803,
+          "printed": "21,803"
+        },
+        {
+          "key": "capital_end",
+          "label": "L Ending capital account",
+          "value": 226345,
+          "printed": "226,345"
+        },
+        {
+          "key": "liab_nonrecourse_begin",
+          "label": "K1 Nonrecourse beginning",
+          "value": 143096,
+          "printed": "143,096"
+        },
+        {
+          "key": "liab_nonrecourse_end",
+          "label": "K1 Nonrecourse ending",
+          "value": 135505,
+          "printed": "135,505"
+        },
+        {
+          "key": "liab_recourse_begin",
+          "label": "K1 Recourse beginning",
+          "value": 29982,
+          "printed": "29,982"
+        },
+        {
+          "key": "liab_recourse_end",
+          "label": "K1 Recourse ending",
+          "value": 49989,
+          "printed": "49,989"
+        },
+        {
+          "key": "profit_pct_begin",
+          "label": "J Profit % beginning",
+          "value": 3.5,
+          "printed": "3.5"
+        },
+        {
+          "key": "profit_pct_end",
+          "label": "J Profit % ending",
+          "value": 3.5,
+          "printed": "3.5"
+        },
+        {
+          "key": "loss_pct_begin",
+          "label": "J Loss % beginning",
+          "value": 3.5,
+          "printed": "3.5"
+        },
+        {
+          "key": "loss_pct_end",
+          "label": "J Loss % ending",
+          "value": 3.5,
+          "printed": "3.5"
+        },
+        {
+          "key": "capital_pct_begin",
+          "label": "J Capital % beginning",
+          "value": 3.5,
+          "printed": "3.5"
+        },
+        {
+          "key": "capital_pct_end",
+          "label": "J Capital % ending",
+          "value": 3.5,
+          "printed": "3.5"
+        }
+      ]
+    },
+    {
+      "file": "forms/05_hudson_row_federal_k3.pdf",
+      "form_type": "federal_k3",
+      "partnership": "Hudson Row Hospitality Partners, LP",
+      "ein": "79-2085516",
+      "packet_pages": [
+        28,
+        48
+      ],
+      "fields": [
+        {
+          "key": "partnership_ein",
+          "label": "A Partnership's EIN",
+          "value": "79-2085516",
+          "printed": "79-2085516"
+        },
+        {
+          "key": "partnership_name_address",
+          "label": "B Partnership's name and address",
+          "value": "Hudson Row Hospitality Partners, LP\n75 Placeholder Street, 9th Floor\nNew York, NY 10013",
+          "printed": "Hudson Row Hospitality Partners, LP\n75 Placeholder Street, 9th Floor\nNew York, NY 10013"
+        },
+        {
+          "key": "partner_tin",
+          "label": "C Partner's SSN or TIN",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_name_address",
+          "label": "D Partner's name and address",
+          "value": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102",
+          "printed": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102"
+        },
+        {
+          "key": "line_1_A_country",
+          "label": "Part II line 1A Sales, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_1_A_us_source",
+          "label": "Part II line 1A Sales, us source",
+          "value": 373331,
+          "printed": "373,331"
+        },
+        {
+          "key": "line_1_A_total",
+          "label": "Part II line 1A Sales, total",
+          "value": 373331,
+          "printed": "373,331"
+        },
+        {
+          "key": "line_25_us_source",
+          "label": "Part II line 25 Expenses allocable to sales income, us source",
+          "value": 299884,
+          "printed": "299,884"
+        },
+        {
+          "key": "line_25_total",
+          "label": "Part II line 25 Expenses allocable to sales income, total",
+          "value": 299884,
+          "printed": "299,884"
+        },
+        {
+          "key": "line_6_A_country",
+          "label": "Part II line 6A Interest income, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_6_A_us_source",
+          "label": "Part II line 6A Interest income, us source",
+          "value": 108,
+          "printed": "108"
+        },
+        {
+          "key": "line_6_A_total",
+          "label": "Part II line 6A Interest income, total",
+          "value": 108,
+          "printed": "108"
+        },
+        {
+          "key": "line_15_A_country",
+          "label": "Part II line 15A Net section 1231 gain, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_15_A_us_source",
+          "label": "Part II line 15A Net section 1231 gain, us source",
+          "value": 14188,
+          "printed": "14,188"
+        },
+        {
+          "key": "line_15_A_total",
+          "label": "Part II line 15A Net section 1231 gain, total",
+          "value": 14188,
+          "printed": "14,188"
+        },
+        {
+          "key": "line_37_us_source",
+          "label": "Part II line 37 Depreciation not included on line 33 or 35, us source",
+          "value": 10727,
+          "printed": "10,727"
+        },
+        {
+          "key": "line_37_total",
+          "label": "Part II line 37 Depreciation not included on line 33 or 35, total",
+          "value": 10727,
+          "printed": "10,727"
+        },
+        {
+          "key": "line_38_us_source",
+          "label": "Part II line 38 Charitable contributions, us source",
+          "value": 1137,
+          "printed": "1,137"
+        },
+        {
+          "key": "line_38_total",
+          "label": "Part II line 38 Charitable contributions, total",
+          "value": 1137,
+          "printed": "1,137"
+        },
+        {
+          "key": "line_24_total",
+          "label": "Part II line 24 Total gross income, total",
+          "value": 387627,
+          "printed": "387,627"
+        },
+        {
+          "key": "line_54_total",
+          "label": "Part II line 54 Total deductions, total",
+          "value": 311748,
+          "printed": "311,748"
+        },
+        {
+          "key": "line_55_total",
+          "label": "Part II line 55 Net income (loss), total",
+          "value": 75879,
+          "printed": "75,879"
+        },
+        {
+          "key": "line_24_us_source",
+          "label": "Part II line 24 Total gross income, us source",
+          "value": 387627,
+          "printed": "387,627"
+        },
+        {
+          "key": "line_54_us_source",
+          "label": "Part II line 54 Total deductions, us source",
+          "value": 311748,
+          "printed": "311,748"
+        },
+        {
+          "key": "line_55_us_source",
+          "label": "Part II line 55 Net income (loss), us source",
+          "value": 75879,
+          "printed": "75,879"
+        },
+        {
+          "key": "p3s2_line_1_us_source",
+          "label": "Part III Section 2 line 1 Total average value of assets, us source",
+          "value": 199876,
+          "printed": "199,876"
+        },
+        {
+          "key": "p3s2_line_1_total",
+          "label": "Part III Section 2 line 1 Total average value of assets, total",
+          "value": 199876,
+          "printed": "199,876"
+        },
+        {
+          "key": "p3s2_line_6a_us_source",
+          "label": "Part III Section 2 line 6a Total assets used for apportionment, us source",
+          "value": 199876,
+          "printed": "199,876"
+        },
+        {
+          "key": "p3s2_line_6a_total",
+          "label": "Part III Section 2 line 6a Total assets used for apportionment, total",
+          "value": 199876,
+          "printed": "199,876"
+        }
+      ]
+    },
+    {
+      "file": "forms/06_hudson_row_ny_k1.pdf",
+      "form_type": "ny_k1",
+      "partnership": "Hudson Row Hospitality Partners, LP",
+      "ein": "79-2085516",
+      "packet_pages": [
+        49,
+        53
+      ],
+      "fields": [
+        {
+          "key": "partnership_name",
+          "label": "Partnership's name",
+          "value": "Hudson Row Hospitality Partners, LP",
+          "printed": "Hudson Row Hospitality Partners, LP"
+        },
+        {
+          "key": "partnership_ein",
+          "label": "Partnership's EIN",
+          "value": "79-2085516",
+          "printed": "79-2085516"
+        },
+        {
+          "key": "partner_name",
+          "label": "Partner's name",
+          "value": "Jordan A. Whitfield",
+          "printed": "Jordan A. Whitfield"
+        },
+        {
+          "key": "partner_tin",
+          "label": "Partner's identifying number",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_address",
+          "label": "Partner's address",
+          "value": "18 Sample Lane",
+          "printed": "18 Sample Lane"
+        },
+        {
+          "key": "partner_city",
+          "label": "Partner's city",
+          "value": "Naples",
+          "printed": "Naples"
+        },
+        {
+          "key": "partner_state",
+          "label": "Partner's state",
+          "value": "FL",
+          "printed": "FL"
+        },
+        {
+          "key": "partner_zip",
+          "label": "Partner's ZIP code",
+          "value": "34102",
+          "printed": "34102"
+        },
+        {
+          "key": "business_allocation_pct",
+          "label": "C Business allocation percentage",
+          "value": 85.0,
+          "printed": "85.0000"
+        },
+        {
+          "key": "line_1_federal",
+          "label": "1 Ordinary business income (loss), federal K-1 amount",
+          "value": 73447,
+          "printed": "73,447"
+        },
+        {
+          "key": "line_1_ny",
+          "label": "1 Ordinary business income (loss), New York State amount",
+          "value": 62430,
+          "printed": "62,430"
+        },
+        {
+          "key": "line_5_federal",
+          "label": "5 Interest income, federal K-1 amount",
+          "value": 108,
+          "printed": "108"
+        },
+        {
+          "key": "line_10_federal",
+          "label": "10 Net section 1231 gain (loss), federal K-1 amount",
+          "value": 14188,
+          "printed": "14,188"
+        },
+        {
+          "key": "line_10_ny",
+          "label": "10 Net section 1231 gain (loss), New York State amount",
+          "value": 12060,
+          "printed": "12,060"
+        },
+        {
+          "key": "line_12_federal",
+          "label": "12 Section 179 deduction, federal K-1 amount",
+          "value": 10727,
+          "printed": "10,727"
+        },
+        {
+          "key": "line_12_ny",
+          "label": "12 Section 179 deduction, New York State amount",
+          "value": 9118,
+          "printed": "9,118"
+        },
+        {
+          "key": "line_13_federal",
+          "label": "13 Other deductions, federal K-1 amount",
+          "value": 1137,
+          "printed": "1,137"
+        },
+        {
+          "key": "line_16_federal",
+          "label": "16 Tax-exempt income and nondeductible expenses, federal K-1 amount",
+          "value": 1137,
+          "printed": "1,137"
+        },
+        {
+          "key": "line_17_federal",
+          "label": "17 Distributions, cash and marketable securities, federal K-1 amount",
+          "value": 21803,
+          "printed": "21,803"
+        },
+        {
+          "key": "line_13_identify",
+          "label": "13 Other deductions, identify",
+          "value": "Cash contributions",
+          "printed": "Cash contributions"
+        },
+        {
+          "key": "capital_begin",
+          "label": "J1 Beginning capital account",
+          "value": 173406,
+          "printed": "173,406"
+        },
+        {
+          "key": "capital_net_income",
+          "label": "J4 Current year increase (decrease)",
+          "value": 74742,
+          "printed": "74,742"
+        },
+        {
+          "key": "capital_withdrawals",
+          "label": "J5 Withdrawals and distributions, cash",
+          "value": 21803,
+          "printed": "21,803"
+        },
+        {
+          "key": "capital_end",
+          "label": "J7 Ending capital account",
+          "value": 226345,
+          "printed": "226,345"
+        },
+        {
+          "key": "profit_pct_begin",
+          "label": "H1 Profit % beginning",
+          "value": 3.5,
+          "printed": "3.5000"
+        },
+        {
+          "key": "profit_pct_end",
+          "label": "H1 Profit % ending",
+          "value": 3.5,
+          "printed": "3.5000"
+        },
+        {
+          "key": "loss_pct_begin",
+          "label": "H2 Loss % beginning",
+          "value": 3.5,
+          "printed": "3.5000"
+        },
+        {
+          "key": "loss_pct_end",
+          "label": "H2 Loss % ending",
+          "value": 3.5,
+          "printed": "3.5000"
+        },
+        {
+          "key": "capital_pct_begin",
+          "label": "H3 Capital % beginning",
+          "value": 3.5,
+          "printed": "3.5000"
+        },
+        {
+          "key": "capital_pct_end",
+          "label": "H3 Capital % ending",
+          "value": 3.5,
+          "printed": "3.5000"
+        },
+        {
+          "key": "liab_nonrecourse_end",
+          "label": "I1 Nonrecourse",
+          "value": 135505,
+          "printed": "135,505"
+        },
+        {
+          "key": "liab_recourse_end",
+          "label": "I3 Recourse",
+          "value": 49989,
+          "printed": "49,989"
+        }
+      ]
+    },
+    {
+      "file": "forms/07_cedar_ridge_federal_k1.pdf",
+      "form_type": "federal_k1",
+      "partnership": "Cedar Ridge Energy Partners, LP",
+      "ein": "69-3317420",
+      "packet_pages": [
+        54,
+        54
+      ],
+      "fields": [
+        {
+          "key": "partnership_ein",
+          "label": "A Partnership's EIN",
+          "value": "69-3317420",
+          "printed": "69-3317420"
+        },
+        {
+          "key": "partnership_name_address",
+          "label": "B Partnership's name and address",
+          "value": "Cedar Ridge Energy Partners, LP\n2200 Demo Parkway\nHouston, TX 77002",
+          "printed": "Cedar Ridge Energy Partners, LP\n2200 Demo Parkway\nHouston, TX 77002"
+        },
+        {
+          "key": "partner_tin",
+          "label": "E Partner's SSN or TIN",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_name_address",
+          "label": "F Partner's name and address",
+          "value": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102",
+          "printed": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102"
+        },
+        {
+          "key": "irs_center",
+          "label": "C IRS center where partnership filed return",
+          "value": "E-FILE",
+          "printed": "E-FILE"
+        },
+        {
+          "key": "partner_entity_type",
+          "label": "I1 Type of entity",
+          "value": "Individual",
+          "printed": "Individual"
+        },
+        {
+          "key": "box_1",
+          "label": "1 Ordinary business income (loss)",
+          "value": 130655,
+          "printed": "130,655"
+        },
+        {
+          "key": "box_5",
+          "label": "5 Interest income",
+          "value": 6446,
+          "printed": "6,446"
+        },
+        {
+          "key": "box_6a",
+          "label": "6a Ordinary dividends",
+          "value": 2951,
+          "printed": "2,951"
+        },
+        {
+          "key": "box_7",
+          "label": "7 Royalties",
+          "value": 18289,
+          "printed": "18,289"
+        },
+        {
+          "key": "box_8",
+          "label": "8 Net short-term capital gain (loss)",
+          "value": -736,
+          "printed": "(736)"
+        },
+        {
+          "key": "box_9a",
+          "label": "9a Net long-term capital gain (loss)",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "box_13",
+          "label": "13 Other deductions, amount",
+          "value": 3887,
+          "printed": "3,887"
+        },
+        {
+          "key": "box_13_code",
+          "label": "13 Other deductions, code",
+          "value": "H",
+          "printed": "H"
+        },
+        {
+          "key": "box_6b",
+          "label": "6b Qualified dividends",
+          "value": 2584,
+          "printed": "2,584"
+        },
+        {
+          "key": "box_21",
+          "label": "21 Foreign taxes paid or accrued",
+          "value": 133,
+          "printed": "133"
+        },
+        {
+          "key": "box_19_code",
+          "label": "19 Distributions, code",
+          "value": "A",
+          "printed": "A"
+        },
+        {
+          "key": "box_19",
+          "label": "19 Distributions, amount",
+          "value": 37232,
+          "printed": "37,232"
+        },
+        {
+          "key": "box_20a_code",
+          "label": "20 Other information, first code",
+          "value": "A",
+          "printed": "A"
+        },
+        {
+          "key": "box_20a",
+          "label": "20 Other information, first amount",
+          "value": 27686,
+          "printed": "27,686"
+        },
+        {
+          "key": "box_20b_code",
+          "label": "20 Other information, second code",
+          "value": "B",
+          "printed": "B"
+        },
+        {
+          "key": "box_20b",
+          "label": "20 Other information, second amount",
+          "value": 1004,
+          "printed": "1,004"
+        },
+        {
+          "key": "capital_begin",
+          "label": "L Beginning capital account",
+          "value": 512493,
+          "printed": "512,493"
+        },
+        {
+          "key": "capital_net_income",
+          "label": "L Current year net income (loss)",
+          "value": 198634,
+          "printed": "198,634"
+        },
+        {
+          "key": "capital_withdrawals",
+          "label": "L Withdrawals and distributions",
+          "value": 37232,
+          "printed": "37,232"
+        },
+        {
+          "key": "capital_end",
+          "label": "L Ending capital account",
+          "value": 673895,
+          "printed": "673,895"
+        },
+        {
+          "key": "liab_nonrecourse_begin",
+          "label": "K1 Nonrecourse beginning",
+          "value": 109738,
+          "printed": "109,738"
+        },
+        {
+          "key": "liab_nonrecourse_end",
+          "label": "K1 Nonrecourse ending",
+          "value": 70241,
+          "printed": "70,241"
+        },
+        {
+          "key": "profit_pct_begin",
+          "label": "J Profit % beginning",
+          "value": 0.75,
+          "printed": "0.75"
+        },
+        {
+          "key": "profit_pct_end",
+          "label": "J Profit % ending",
+          "value": 0.75,
+          "printed": "0.75"
+        },
+        {
+          "key": "loss_pct_begin",
+          "label": "J Loss % beginning",
+          "value": 0.75,
+          "printed": "0.75"
+        },
+        {
+          "key": "loss_pct_end",
+          "label": "J Loss % ending",
+          "value": 0.75,
+          "printed": "0.75"
+        },
+        {
+          "key": "capital_pct_begin",
+          "label": "J Capital % beginning",
+          "value": 0.75,
+          "printed": "0.75"
+        },
+        {
+          "key": "capital_pct_end",
+          "label": "J Capital % ending",
+          "value": 0.75,
+          "printed": "0.75"
+        }
+      ]
+    },
+    {
+      "file": "forms/08_cedar_ridge_federal_k3.pdf",
+      "form_type": "federal_k3",
+      "partnership": "Cedar Ridge Energy Partners, LP",
+      "ein": "69-3317420",
+      "packet_pages": [
+        55,
+        75
+      ],
+      "fields": [
+        {
+          "key": "partnership_ein",
+          "label": "A Partnership's EIN",
+          "value": "69-3317420",
+          "printed": "69-3317420"
+        },
+        {
+          "key": "partnership_name_address",
+          "label": "B Partnership's name and address",
+          "value": "Cedar Ridge Energy Partners, LP\n2200 Demo Parkway\nHouston, TX 77002",
+          "printed": "Cedar Ridge Energy Partners, LP\n2200 Demo Parkway\nHouston, TX 77002"
+        },
+        {
+          "key": "partner_tin",
+          "label": "C Partner's SSN or TIN",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_name_address",
+          "label": "D Partner's name and address",
+          "value": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102",
+          "printed": "Jordan A. Whitfield\n18 Sample Lane\nNaples, FL 34102"
+        },
+        {
+          "key": "line_1_A_country",
+          "label": "Part II line 1A Sales, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_1_A_us_source",
+          "label": "Part II line 1A Sales, us source",
+          "value": 1144697,
+          "printed": "1,144,697"
+        },
+        {
+          "key": "line_1_A_total",
+          "label": "Part II line 1A Sales, total",
+          "value": 1144697,
+          "printed": "1,144,697"
+        },
+        {
+          "key": "line_25_us_source",
+          "label": "Part II line 25 Expenses allocable to sales income, us source",
+          "value": 1014042,
+          "printed": "1,014,042"
+        },
+        {
+          "key": "line_25_total",
+          "label": "Part II line 25 Expenses allocable to sales income, total",
+          "value": 1014042,
+          "printed": "1,014,042"
+        },
+        {
+          "key": "line_6_A_country",
+          "label": "Part II line 6A Interest income, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_6_A_us_source",
+          "label": "Part II line 6A Interest income, us source",
+          "value": 4512,
+          "printed": "4,512"
+        },
+        {
+          "key": "line_6_A_total",
+          "label": "Part II line 6A Interest income, total",
+          "value": 4512,
+          "printed": "4,512"
+        },
+        {
+          "key": "line_6_B_country",
+          "label": "Part II line 6B Interest income, country",
+          "value": "UK",
+          "printed": "UK"
+        },
+        {
+          "key": "line_6_B_passive",
+          "label": "Part II line 6B Interest income, passive",
+          "value": 1934,
+          "printed": "1,934"
+        },
+        {
+          "key": "line_6_B_total",
+          "label": "Part II line 6B Interest income, total",
+          "value": 1934,
+          "printed": "1,934"
+        },
+        {
+          "key": "line_7_A_country",
+          "label": "Part II line 7A Ordinary dividends, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_7_A_us_source",
+          "label": "Part II line 7A Ordinary dividends, us source",
+          "value": 257,
+          "printed": "257"
+        },
+        {
+          "key": "line_7_A_total",
+          "label": "Part II line 7A Ordinary dividends, total",
+          "value": 257,
+          "printed": "257"
+        },
+        {
+          "key": "line_7_B_country",
+          "label": "Part II line 7B Ordinary dividends, country",
+          "value": "UK",
+          "printed": "UK"
+        },
+        {
+          "key": "line_7_B_passive",
+          "label": "Part II line 7B Ordinary dividends, passive",
+          "value": 110,
+          "printed": "110"
+        },
+        {
+          "key": "line_7_B_total",
+          "label": "Part II line 7B Ordinary dividends, total",
+          "value": 110,
+          "printed": "110"
+        },
+        {
+          "key": "line_8_A_country",
+          "label": "Part II line 8A Qualified dividends, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_8_A_us_source",
+          "label": "Part II line 8A Qualified dividends, us source",
+          "value": 1809,
+          "printed": "1,809"
+        },
+        {
+          "key": "line_8_A_total",
+          "label": "Part II line 8A Qualified dividends, total",
+          "value": 1809,
+          "printed": "1,809"
+        },
+        {
+          "key": "line_8_B_country",
+          "label": "Part II line 8B Qualified dividends, country",
+          "value": "UK",
+          "printed": "UK"
+        },
+        {
+          "key": "line_8_B_passive",
+          "label": "Part II line 8B Qualified dividends, passive",
+          "value": 775,
+          "printed": "775"
+        },
+        {
+          "key": "line_8_B_total",
+          "label": "Part II line 8B Qualified dividends, total",
+          "value": 775,
+          "printed": "775"
+        },
+        {
+          "key": "line_10_A_country",
+          "label": "Part II line 10A Royalties and license fees, country",
+          "value": "US",
+          "printed": "US"
+        },
+        {
+          "key": "line_10_A_us_source",
+          "label": "Part II line 10A Royalties and license fees, us source",
+          "value": 18289,
+          "printed": "18,289"
+        },
+        {
+          "key": "line_10_A_total",
+          "label": "Part II line 10A Royalties and license fees, total",
+          "value": 18289,
+          "printed": "18,289"
+        },
+        {
+          "key": "line_27_by_partner",
+          "label": "Part II line 27 Net short-term capital loss, by partner",
+          "value": 736,
+          "printed": "736"
+        },
+        {
+          "key": "line_27_total",
+          "label": "Part II line 27 Net short-term capital loss, total",
+          "value": 736,
+          "printed": "736"
+        },
+        {
+          "key": "line_12_A_country",
+          "label": "Part II line 12A Net long-term capital gain, country",
+          "value": "XX",
+          "printed": "XX"
+        },
+        {
+          "key": "line_12_A_by_partner",
+          "label": "Part II line 12A Net long-term capital gain, by partner",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "line_12_A_total",
+          "label": "Part II line 12A Net long-term capital gain, total",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "line_42_by_partner",
+          "label": "Part II line 42 Other interest expense, investment, by partner",
+          "value": 3887,
+          "printed": "3,887"
+        },
+        {
+          "key": "line_42_total",
+          "label": "Part II line 42 Other interest expense, investment, total",
+          "value": 3887,
+          "printed": "3,887"
+        },
+        {
+          "key": "line_24_by_partner",
+          "label": "Part II line 24 Total gross income, by partner",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "line_54_by_partner",
+          "label": "Part II line 54 Total deductions, by partner",
+          "value": 4623,
+          "printed": "4,623"
+        },
+        {
+          "key": "line_55_by_partner",
+          "label": "Part II line 55 Net income (loss), by partner",
+          "value": 40426,
+          "printed": "40,426"
+        },
+        {
+          "key": "line_24_passive",
+          "label": "Part II line 24 Total gross income, passive",
+          "value": 2819,
+          "printed": "2,819"
+        },
+        {
+          "key": "line_55_passive",
+          "label": "Part II line 55 Net income (loss), passive",
+          "value": 2819,
+          "printed": "2,819"
+        },
+        {
+          "key": "line_24_total",
+          "label": "Part II line 24 Total gross income, total",
+          "value": 1217432,
+          "printed": "1,217,432"
+        },
+        {
+          "key": "line_54_total",
+          "label": "Part II line 54 Total deductions, total",
+          "value": 1018665,
+          "printed": "1,018,665"
+        },
+        {
+          "key": "line_55_total",
+          "label": "Part II line 55 Net income (loss), total",
+          "value": 198767,
+          "printed": "198,767"
+        },
+        {
+          "key": "line_24_us_source",
+          "label": "Part II line 24 Total gross income, us source",
+          "value": 1169564,
+          "printed": "1,169,564"
+        },
+        {
+          "key": "line_54_us_source",
+          "label": "Part II line 54 Total deductions, us source",
+          "value": 1014042,
+          "printed": "1,014,042"
+        },
+        {
+          "key": "line_55_us_source",
+          "label": "Part II line 55 Net income (loss), us source",
+          "value": 155522,
+          "printed": "155,522"
+        },
+        {
+          "key": "p3s2_line_1_us_source",
+          "label": "Part III Section 2 line 1 Total average value of assets, us source",
+          "value": 548704,
+          "printed": "548,704"
+        },
+        {
+          "key": "p3s2_line_1_passive",
+          "label": "Part III Section 2 line 1 Total average value of assets, passive",
+          "value": 44490,
+          "printed": "44,490"
+        },
+        {
+          "key": "p3s2_line_1_total",
+          "label": "Part III Section 2 line 1 Total average value of assets, total",
+          "value": 593194,
+          "printed": "593,194"
+        },
+        {
+          "key": "p3s2_line_6a_us_source",
+          "label": "Part III Section 2 line 6a Total assets used for apportionment, us source",
+          "value": 548704,
+          "printed": "548,704"
+        },
+        {
+          "key": "p3s2_line_6a_passive",
+          "label": "Part III Section 2 line 6a Total assets used for apportionment, passive",
+          "value": 44490,
+          "printed": "44,490"
+        },
+        {
+          "key": "p3s2_line_6a_total",
+          "label": "Part III Section 2 line 6a Total assets used for apportionment, total",
+          "value": 593194,
+          "printed": "593,194"
+        },
+        {
+          "key": "p3s2_line_6c_us_source",
+          "label": "Part III Section 2 line 6c Assets attracting investment interest expense, us source",
+          "value": 548704,
+          "printed": "548,704"
+        },
+        {
+          "key": "p3s2_line_6c_passive",
+          "label": "Part III Section 2 line 6c Assets attracting investment interest expense, passive",
+          "value": 44490,
+          "printed": "44,490"
+        },
+        {
+          "key": "p3s2_line_6c_total",
+          "label": "Part III Section 2 line 6c Assets attracting investment interest expense, total",
+          "value": 593194,
+          "printed": "593,194"
+        },
+        {
+          "key": "p3s4_line_1A_country",
+          "label": "Part III Section 4 line 1A Foreign taxes, country",
+          "value": "UK",
+          "printed": "UK"
+        },
+        {
+          "key": "p3s4_line_1A_type_of_tax",
+          "label": "Part III Section 4 line 1A Foreign taxes, type of tax",
+          "value": "WHTD",
+          "printed": "WHTD"
+        },
+        {
+          "key": "p3s4_line_1A_passive_foreign",
+          "label": "Part III Section 4 line 1A Foreign taxes, passive foreign",
+          "value": 133,
+          "printed": "133"
+        },
+        {
+          "key": "p3s4_line_1A_total",
+          "label": "Part III Section 4 line 1A Foreign taxes, total",
+          "value": 133,
+          "printed": "133"
+        }
+      ]
+    },
+    {
+      "file": "forms/09_cedar_ridge_ca_k1.pdf",
+      "form_type": "ca_k1",
+      "partnership": "Cedar Ridge Energy Partners, LP",
+      "ein": "69-3317420",
+      "packet_pages": [
+        76,
+        79
+      ],
+      "fields": [
+        {
+          "key": "partnership_name",
+          "label": "Partnership's name",
+          "value": "Cedar Ridge Energy Partners, LP",
+          "printed": "Cedar Ridge Energy Partners, LP"
+        },
+        {
+          "key": "partnership_ein",
+          "label": "Partnership's FEIN",
+          "value": "69-3317420",
+          "printed": "69-3317420"
+        },
+        {
+          "key": "partner_name",
+          "label": "Partner's name",
+          "value": "Jordan A. Whitfield",
+          "printed": "Jordan A. Whitfield"
+        },
+        {
+          "key": "partner_tin",
+          "label": "Partner's identifying number",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_address",
+          "label": "Partner's address",
+          "value": "18 Sample Lane",
+          "printed": "18 Sample Lane"
+        },
+        {
+          "key": "partner_city",
+          "label": "Partner's city",
+          "value": "Naples",
+          "printed": "Naples"
+        },
+        {
+          "key": "partner_state",
+          "label": "Partner's state",
+          "value": "FL",
+          "printed": "FL"
+        },
+        {
+          "key": "partner_zip",
+          "label": "Partner's ZIP code",
+          "value": "34102",
+          "printed": "34102"
+        },
+        {
+          "key": "partnership_address",
+          "label": "Partnership's address",
+          "value": "2200 Demo Parkway",
+          "printed": "2200 Demo Parkway"
+        },
+        {
+          "key": "partnership_city",
+          "label": "Partnership's city",
+          "value": "Houston",
+          "printed": "Houston"
+        },
+        {
+          "key": "partnership_state",
+          "label": "Partnership's state",
+          "value": "TX",
+          "printed": "TX"
+        },
+        {
+          "key": "partnership_zip",
+          "label": "Partnership's ZIP code",
+          "value": "77002",
+          "printed": "77002"
+        },
+        {
+          "key": "line_1_federal",
+          "label": "1 Ordinary income (loss) from trade or business, (b) federal",
+          "value": 130655,
+          "printed": "130,655"
+        },
+        {
+          "key": "line_1_adjustment",
+          "label": "1 Ordinary income (loss) from trade or business, (c) California adjustment",
+          "value": -2824,
+          "printed": "(2,824)"
+        },
+        {
+          "key": "line_1_total",
+          "label": "1 Ordinary income (loss) from trade or business, (d) total using California law",
+          "value": 127831,
+          "printed": "127,831"
+        },
+        {
+          "key": "line_1_ca_source",
+          "label": "1 Ordinary income (loss) from trade or business, (e) California source",
+          "value": 28123,
+          "printed": "28,123"
+        },
+        {
+          "key": "line_5_federal",
+          "label": "5 Interest income, (b) federal",
+          "value": 6446,
+          "printed": "6,446"
+        },
+        {
+          "key": "line_5_total",
+          "label": "5 Interest income, (d) total using California law",
+          "value": 6446,
+          "printed": "6,446"
+        },
+        {
+          "key": "line_6_federal",
+          "label": "6 Dividends, (b) federal",
+          "value": 2951,
+          "printed": "2,951"
+        },
+        {
+          "key": "line_6_total",
+          "label": "6 Dividends, (d) total using California law",
+          "value": 2951,
+          "printed": "2,951"
+        },
+        {
+          "key": "line_7_federal",
+          "label": "7 Royalties, (b) federal",
+          "value": 18289,
+          "printed": "18,289"
+        },
+        {
+          "key": "line_7_total",
+          "label": "7 Royalties, (d) total using California law",
+          "value": 18289,
+          "printed": "18,289"
+        },
+        {
+          "key": "line_8_federal",
+          "label": "8 Net short-term capital gain (loss), (b) federal",
+          "value": -736,
+          "printed": "(736)"
+        },
+        {
+          "key": "line_8_total",
+          "label": "8 Net short-term capital gain (loss), (d) total using California law",
+          "value": -736,
+          "printed": "(736)"
+        },
+        {
+          "key": "line_9_federal",
+          "label": "9 Net long-term capital gain (loss), (b) federal",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "line_9_total",
+          "label": "9 Net long-term capital gain (loss), (d) total using California law",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "line_13c_federal",
+          "label": "13c Investment interest expense, (b) federal",
+          "value": 3887,
+          "printed": "3,887"
+        },
+        {
+          "key": "line_13c_total",
+          "label": "13c Investment interest expense, (d) total using California law",
+          "value": 3887,
+          "printed": "3,887"
+        },
+        {
+          "key": "capital_begin",
+          "label": "Capital account beginning",
+          "value": 512493,
+          "printed": "512,493"
+        },
+        {
+          "key": "capital_net_income",
+          "label": "Current year net income (loss)",
+          "value": 198634,
+          "printed": "198,634"
+        },
+        {
+          "key": "capital_withdrawals",
+          "label": "Withdrawals and distributions",
+          "value": 37232,
+          "printed": "37,232"
+        },
+        {
+          "key": "capital_end",
+          "label": "Capital account ending",
+          "value": 673895,
+          "printed": "673,895"
+        },
+        {
+          "key": "profit_pct_begin",
+          "label": "D Profit % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "profit_pct_end",
+          "label": "D Profit % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "loss_pct_begin",
+          "label": "D Loss % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "loss_pct_end",
+          "label": "D Loss % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "capital_pct_begin",
+          "label": "D Capital % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "capital_pct_end",
+          "label": "D Capital % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "liab_nonrecourse_begin",
+          "label": "E Nonrecourse beginning",
+          "value": 109738,
+          "printed": "109,738"
+        },
+        {
+          "key": "liab_nonrecourse_end",
+          "label": "E Nonrecourse ending",
+          "value": 70241,
+          "printed": "70,241"
+        }
+      ]
+    },
+    {
+      "file": "forms/10_cedar_ridge_ny_k1.pdf",
+      "form_type": "ny_k1",
+      "partnership": "Cedar Ridge Energy Partners, LP",
+      "ein": "69-3317420",
+      "packet_pages": [
+        80,
+        84
+      ],
+      "fields": [
+        {
+          "key": "partnership_name",
+          "label": "Partnership's name",
+          "value": "Cedar Ridge Energy Partners, LP",
+          "printed": "Cedar Ridge Energy Partners, LP"
+        },
+        {
+          "key": "partnership_ein",
+          "label": "Partnership's EIN",
+          "value": "69-3317420",
+          "printed": "69-3317420"
+        },
+        {
+          "key": "partner_name",
+          "label": "Partner's name",
+          "value": "Jordan A. Whitfield",
+          "printed": "Jordan A. Whitfield"
+        },
+        {
+          "key": "partner_tin",
+          "label": "Partner's identifying number",
+          "value": "XXX-XX-4821",
+          "printed": "XXX-XX-4821"
+        },
+        {
+          "key": "partner_address",
+          "label": "Partner's address",
+          "value": "18 Sample Lane",
+          "printed": "18 Sample Lane"
+        },
+        {
+          "key": "partner_city",
+          "label": "Partner's city",
+          "value": "Naples",
+          "printed": "Naples"
+        },
+        {
+          "key": "partner_state",
+          "label": "Partner's state",
+          "value": "FL",
+          "printed": "FL"
+        },
+        {
+          "key": "partner_zip",
+          "label": "Partner's ZIP code",
+          "value": "34102",
+          "printed": "34102"
+        },
+        {
+          "key": "business_allocation_pct",
+          "label": "C Business allocation percentage",
+          "value": 15.0,
+          "printed": "15.0000"
+        },
+        {
+          "key": "line_1_federal",
+          "label": "1 Ordinary business income (loss), federal K-1 amount",
+          "value": 130655,
+          "printed": "130,655"
+        },
+        {
+          "key": "line_1_ny",
+          "label": "1 Ordinary business income (loss), New York State amount",
+          "value": 19598,
+          "printed": "19,598"
+        },
+        {
+          "key": "line_5_federal",
+          "label": "5 Interest income, federal K-1 amount",
+          "value": 6446,
+          "printed": "6,446"
+        },
+        {
+          "key": "line_6_federal",
+          "label": "6 Ordinary dividends, federal K-1 amount",
+          "value": 2951,
+          "printed": "2,951"
+        },
+        {
+          "key": "line_7_federal",
+          "label": "7 Royalties, federal K-1 amount",
+          "value": 18289,
+          "printed": "18,289"
+        },
+        {
+          "key": "line_8_federal",
+          "label": "8 Net short-term capital gain (loss), federal K-1 amount",
+          "value": -736,
+          "printed": "(736)"
+        },
+        {
+          "key": "line_9_federal",
+          "label": "9 Net long-term capital gain (loss), federal K-1 amount",
+          "value": 45049,
+          "printed": "45,049"
+        },
+        {
+          "key": "line_13_federal",
+          "label": "13 Other deductions, federal K-1 amount",
+          "value": 3887,
+          "printed": "3,887"
+        },
+        {
+          "key": "line_17_federal",
+          "label": "17 Distributions, cash and marketable securities, federal K-1 amount",
+          "value": 37232,
+          "printed": "37,232"
+        },
+        {
+          "key": "line_13_identify",
+          "label": "13 Other deductions, identify",
+          "value": "Investment interest expense",
+          "printed": "Investment interest expense"
+        },
+        {
+          "key": "capital_begin",
+          "label": "J1 Beginning capital account",
+          "value": 512493,
+          "printed": "512,493"
+        },
+        {
+          "key": "capital_net_income",
+          "label": "J4 Current year increase (decrease)",
+          "value": 198634,
+          "printed": "198,634"
+        },
+        {
+          "key": "capital_withdrawals",
+          "label": "J5 Withdrawals and distributions, cash",
+          "value": 37232,
+          "printed": "37,232"
+        },
+        {
+          "key": "capital_end",
+          "label": "J7 Ending capital account",
+          "value": 673895,
+          "printed": "673,895"
+        },
+        {
+          "key": "profit_pct_begin",
+          "label": "H1 Profit % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "profit_pct_end",
+          "label": "H1 Profit % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "loss_pct_begin",
+          "label": "H2 Loss % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "loss_pct_end",
+          "label": "H2 Loss % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "capital_pct_begin",
+          "label": "H3 Capital % beginning",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "capital_pct_end",
+          "label": "H3 Capital % ending",
+          "value": 0.75,
+          "printed": "0.7500"
+        },
+        {
+          "key": "liab_nonrecourse_end",
+          "label": "I1 Nonrecourse",
+          "value": 70241,
+          "printed": "70,241"
+        }
+      ]
+    }
+  ],
+  "rollup": {
+    "federal_k1": {
+      "box_2": -24778,
+      "box_5": 9185,
+      "box_9a": 50184,
+      "box_10": 52620,
+      "box_13": 6489,
+      "box_19": 92503,
+      "box_20a": 30425,
+      "box_20b": 1299,
+      "capital_begin": 1307224,
+      "capital_contributed": 71898,
+      "capital_net_income": 293331,
+      "capital_withdrawals": 92503,
+      "capital_end": 1579950,
+      "liab_nonrecourse_begin": 412910,
+      "liab_nonrecourse_end": 304955,
+      "liab_qualified_begin": 711554,
+      "liab_qualified_end": 229724,
+      "box_1": 204102,
+      "box_12": 10727,
+      "box_17": 842,
+      "box_18": 1137,
+      "liab_recourse_begin": 29982,
+      "liab_recourse_end": 49989,
+      "box_6a": 2951,
+      "box_7": 18289,
+      "box_8": -736,
+      "box_6b": 2584,
+      "box_21": 133
+    },
+    "federal_k3": {
+      "line_3_A_us_source": 140738,
+      "line_3_A_total": 140738,
+      "line_33_us_source": 66206,
+      "line_33_total": 66206,
+      "line_34_us_source": 99310,
+      "line_34_total": 99310,
+      "line_6_A_us_source": 7251,
+      "line_6_A_total": 7251,
+      "line_12_A_by_partner": 50184,
+      "line_12_A_total": 50184,
+      "line_15_A_us_source": 52620,
+      "line_15_A_total": 52620,
+      "line_42_by_partner": 5352,
+      "line_42_total": 5352,
+      "line_24_by_partner": 50184,
+      "line_54_by_partner": 6088,
+      "line_55_by_partner": 44096,
+      "line_24_total": 1791995,
+      "line_54_total": 1497394,
+      "line_55_total": 294601,
+      "line_24_us_source": 1738992,
+      "line_54_us_source": 1491306,
+      "line_55_us_source": 247686,
+      "p3s2_line_1_us_source": 1399098,
+      "p3s2_line_1_total": 1443588,
+      "p3s2_line_6a_us_source": 1399098,
+      "p3s2_line_6a_total": 1443588,
+      "p3s2_line_6c_us_source": 1199222,
+      "p3s2_line_6c_total": 1243712,
+      "line_1_A_us_source": 1518028,
+      "line_1_A_total": 1518028,
+      "line_25_us_source": 1313926,
+      "line_25_total": 1313926,
+      "line_37_us_source": 10727,
+      "line_37_total": 10727,
+      "line_38_us_source": 1137,
+      "line_38_total": 1137,
+      "line_6_B_passive": 1934,
+      "line_6_B_total": 1934,
+      "line_7_A_us_source": 257,
+      "line_7_A_total": 257,
+      "line_7_B_passive": 110,
+      "line_7_B_total": 110,
+      "line_8_A_us_source": 1809,
+      "line_8_A_total": 1809,
+      "line_8_B_passive": 775,
+      "line_8_B_total": 775,
+      "line_10_A_us_source": 18289,
+      "line_10_A_total": 18289,
+      "line_27_by_partner": 736,
+      "line_27_total": 736,
+      "line_24_passive": 2819,
+      "line_55_passive": 2819,
+      "p3s2_line_1_passive": 44490,
+      "p3s2_line_6a_passive": 44490,
+      "p3s2_line_6c_passive": 44490,
+      "p3s4_line_1A_passive_foreign": 133,
+      "p3s4_line_1A_total": 133
+    },
+    "ca_k1": {
+      "line_2_federal": -24778,
+      "line_2_adjustment": 193,
+      "line_2_total": -24585,
+      "line_2_ca_source": -24585,
+      "line_5_federal": 9077,
+      "line_5_total": 9077,
+      "line_9_federal": 50184,
+      "line_9_total": 50184,
+      "line_10a_federal": 38432,
+      "line_10a_total": 38432,
+      "line_10a_ca_source": 38432,
+      "line_13c_federal": 5352,
+      "line_13c_total": 5352,
+      "capital_begin": 1133818,
+      "capital_contributed": 71898,
+      "capital_net_income": 218589,
+      "capital_withdrawals": 70700,
+      "capital_end": 1353605,
+      "liab_nonrecourse_begin": 269814,
+      "liab_nonrecourse_end": 169450,
+      "liab_qualified_begin": 711554,
+      "liab_qualified_end": 229724,
+      "line_1_federal": 130655,
+      "line_1_adjustment": -2824,
+      "line_1_total": 127831,
+      "line_1_ca_source": 28123,
+      "line_6_federal": 2951,
+      "line_6_total": 2951,
+      "line_7_federal": 18289,
+      "line_7_total": 18289,
+      "line_8_federal": -736,
+      "line_8_total": -736
+    },
+    "ny_k1": {
+      "line_1_federal": 204102,
+      "line_1_ny": 82028,
+      "line_5_federal": 6554,
+      "line_10_federal": 14188,
+      "line_10_ny": 12060,
+      "line_12_federal": 10727,
+      "line_12_ny": 9118,
+      "line_13_federal": 5024,
+      "line_16_federal": 1137,
+      "line_17_federal": 59035,
+      "capital_begin": 685899,
+      "capital_net_income": 273376,
+      "capital_withdrawals": 59035,
+      "capital_end": 900240,
+      "liab_nonrecourse_end": 205746,
+      "liab_recourse_end": 49989,
+      "line_6_federal": 2951,
+      "line_7_federal": 18289,
+      "line_8_federal": -736,
+      "line_9_federal": 45049
+    }
+  }
+}

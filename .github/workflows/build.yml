@@ -1,0 +1,54 @@
+name: Build apps
+
+# Builds the Mac and Windows apps on every push, and attaches them to a release when a version tag (v1.0) is pushed.
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write # to attach the apps to a release
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      UV_PYTHON_PREFERENCE: only-system # build with the Python set up below
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: uv run python packaging/build.py
+      - name: Check the built app works
+        run: python packaging/smoke_test.py
+      - name: Name the download
+        run: |
+          if [ "$RUNNER_OS" = "macOS" ]; then
+            ditto -c -k --keepParent dist/xtract.app xtract-mac.zip
+            echo "DOWNLOAD=xtract-mac.zip" >> "$GITHUB_ENV"
+          else
+            cp dist/xtract.exe xtract-windows.exe
+            echo "DOWNLOAD=xtract-windows.exe" >> "$GITHUB_ENV"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.DOWNLOAD }}
+          path: ${{ env.DOWNLOAD }}
+      - name: Attach to the release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --generate-notes || true
+          gh release upload "$GITHUB_REF_NAME" "$DOWNLOAD" --clobber
