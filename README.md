@@ -18,21 +18,6 @@ A desktop app for Mac and Windows, built on the [Unsiloed AI](https://www.unsilo
 
 It starts in **Practice mode**, which answers from built-in sample results. No account, no key, no credits. For real results, untick Practice mode and paste your Unsiloed API key.
 
-## Results
-
-Two real runs through the Unsiloed API on a 10-page sample packet: a federal, a California and a New York K-1, with 104 filled-in fields. Every value was compared to the known correct one.
-
-| Packet | Correct | Wrong | Flagged for review | Wrong but shown green |
-|---|---|---|---|---|
-| Clean PDF | 104 of 104 | 0 | 5, all of them correct | 0 |
-| Rough scan | 81 of 104 | 23 | 36, of which 15 were wrong | 8 |
-
-- **On a clean PDF, the reviewer checks 5 fields instead of 104.**
-- **On a rough scan, the scores caught 15 of the 23 wrong values and missed 8.** The scan is deliberately harsh: 110 DPI, black and white, tilted 3 degrees, with a shadow down one side. 18 of the 23 misses are on the New York form, whose small print the scan makes nearly unreadable.
-- In both runs, all 28 boxes that are empty on the forms came back empty.
-
-This is one packet, so it's a first look, not a benchmark.
-
 ## How it works
 
 ```mermaid
@@ -49,7 +34,7 @@ flowchart LR
 3. **Submit a packet.** Pick a PDF. One PDF is one client's packet, with K-1s from several partnerships.
 4. **Split.** Unsiloed finds which pages belong to which form type. You check the result, and the app flags a group with the wrong page count, such as three K-1s merged into one.
 5. **Extract.** Unsiloed pulls each form's fields. Every field comes back with two scores and the page it came from.
-6. **Get the Excel.** The app builds the workbook and shows a summary, such as "104 fields: 99 green, 2 yellow, 3 red".
+6. **Get the Excel.** The app builds the workbook and shows how many fields are green, yellow and red.
 
 The setup is saved, so steps 1 and 2 are done once. The app ships with the K-1 setup already filled in.
 
@@ -77,7 +62,7 @@ Extract  POST /v2/extract          one form + schema_data             <- your sc
 
 One sheet per form, plus a client rollup sheet that sums each box across partnerships. A total takes the color of its least confident part.
 
-![The rollup sheet from the rough-scan run](docs/excel-rollup.png)
+![The rollup sheet](docs/excel-rollup.png)
 
 | Column | Example |
 |---|---|
@@ -86,7 +71,7 @@ One sheet per form, plus a client rollup sheet that sums each box across partner
 | Confidence | 0.98 |
 | Where to check | Packet page 1 |
 
-Unsiloed returns two scores per field. The app colors by the lower one. In testing, a misread value scored 0.98 on one score and 0.41 on the other, so using the lower one is what gets it flagged.
+Unsiloed returns two scores per field. The app colors by the lower one.
 
 ## Limits
 
