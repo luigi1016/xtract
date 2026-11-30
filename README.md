@@ -9,9 +9,11 @@ A desktop app for Mac and Windows, built on the [Unsiloed AI](https://www.unsilo
 ## Try it
 
 1. Download the app for **[Mac](https://github.com/luigi1016/xtract/releases/latest/download/xtract-mac.zip)** (Apple Silicon) or **[Windows](https://github.com/luigi1016/xtract/releases/latest/download/xtract-windows.exe)**.
-2. Open it. The first time, your system warns that it's from an unidentified developer.
-   - Mac: open System Settings, go to Privacy & Security, and click Open Anyway.
-   - Windows: click More info, then Run anyway.
+2. Open it. The first time, your system blocks it because it's from an unidentified developer. You only have to get past this once.
+   - **Mac:** unzip it, double-click the app, and close the warning. Then open System Settings, go to **Privacy & Security**, and scroll down to **Security**. An **Open Anyway** button for xtract appears there after you've tried to open the app. Click it.
+
+     ![The Security section of Privacy & Security, where Open Anyway appears](docs/mac-security-settings.png)
+   - **Windows:** click More info, then Run anyway.
 3. Pick a sample packet and click **Split packet**.
 
 It starts in **Practice mode**, which answers from built-in sample results. No account, no key, no credits. For real results, untick Practice mode and paste your Unsiloed API key.
